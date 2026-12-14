@@ -1,0 +1,8 @@
+{
+  "name": "itf-github-sponsorship",
+  "version": "0.1.0",
+  "description": "Only for GitHub Sponsors material or a repository's `FUNDING.yml`: draft a Sponsors profile, tiers, funding links or an update. Entry point to Impact to Funding's GitHub sponsorship playbook. Installs and uses the Impact to Funding skill.",
+  "author": { "name": "Artem Zhiganov" },
+  "homepage": "https://github.com/zhiganov/impact-to-funding",
+  "dependencies": ["itf"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "itf-organisation-contributions",
+  "version": "0.1.0",
+  "description": "Offer your skills to an existing organisation: inspect a need it has published, or find compatible needs, and shape a bounded contribution. Entry point to Impact to Funding's organisation contribution playbook. Installs and uses the Impact to Funding skill.",
+  "author": { "name": "Artem Zhiganov" },
+  "homepage": "https://github.com/zhiganov/impact-to-funding",
+  "dependencies": ["itf"]
+}

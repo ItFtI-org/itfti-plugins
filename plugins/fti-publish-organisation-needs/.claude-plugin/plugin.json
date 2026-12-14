@@ -1,0 +1,8 @@
+{
+  "name": "fti-publish-organisation-needs",
+  "version": "0.1.1",
+  "description": "Describe what your organisation needs help with, such as skills, time or equipment, in a file that volunteers and their AI assistants can read. Writes and checks an FtI needs file you publish yourself.",
+  "author": { "name": "Artem Zhiganov" },
+  "homepage": "https://itfti.org/fti/needs",
+  "license": "CC0-1.0"
+}

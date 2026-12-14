@@ -6,6 +6,27 @@ This repository holds Claude Code plugins for ItFtI. The entry plugins give you 
 
 `plugins/itf/` holds the core skill and its local reference library. ItF's release workflow generates this folder from a tagged release. Make changes in the [source repository](https://github.com/zhiganov/impact-to-funding), then release them through that workflow. The folder includes its licences.
 
+## FtI publisher skills
+
+Use `fti-publish-funding-intentions` to turn a funding page into an FtI
+manifest. Use `fti-publish-organisation-needs` to describe what your
+organisation needs help with. Each skill drafts and checks a file for you
+to publish on your own site.
+
+**Claude.ai:** Turn on **Code execution and file creation**. Go to
+**Customize → Plugins → Add from a repository**, enter
+`ItFtI-org/itfti-plugins`, then add the skill's plugin from the `itfti`
+marketplace.
+
+**Claude Code:** Add the marketplace and install the plugin you need. The
+local check uses Python 3 and `jsonschema`.
+
+```sh
+claude plugin marketplace add ItFtI-org/itfti-plugins
+claude plugin install fti-publish-funding-intentions@itfti
+claude plugin install fti-publish-organisation-needs@itfti
+```
+
 ## Ask for support
 
 Use this plugin to draft or revise a request for funding, sponsorship, time or resources.
@@ -50,4 +71,5 @@ The entry plugins are for Claude Code only for now.
 
 ## Licences
 
-[Software and tests use MIT; written content uses CC BY-SA 4.0.](LICENSE)
+The [FtI publisher plugins use CC0 1.0](LICENSE). Other original software
+and tests use MIT, and other written content uses CC BY-SA 4.0.

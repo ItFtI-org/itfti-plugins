@@ -1,0 +1,19 @@
+{
+  "name": "itf",
+  "version": "0.10.0",
+  "description": "Help people put their skills, energy and experience towards real problems, develop meaningful contributions with others, learn what difference their work makes, and explore sustainable support. Use for exploring direction, collaboration, theories of change, source-linked examples and candidate patterns, evidence review, funding briefs and progress reports. No predefined decision, project or fundraising goal is required. Does not supply matching, introductions, funding or impact certification, or authorise outreach or money movement.",
+  "author": {
+    "name": "Artem Zhiganov"
+  },
+  "skills": ".",
+  "mcpServers": {
+    "itf_library": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/library-runtime/server/server.mjs",
+        "--snapshot",
+        "${CLAUDE_PLUGIN_ROOT}/library-runtime/library-snapshot.json"
+      ]
+    }
+  }
+}

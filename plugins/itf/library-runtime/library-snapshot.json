@@ -1,0 +1,954 @@
+{
+  "format": "itf.library.snapshot/1",
+  "sourceRepository": "https://github.com/zhiganov/impact-to-funding",
+  "sourceRevision": "73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f",
+  "mappingRevision": "itf.library.mapping/3",
+  "indexPath": "references/library/README.md",
+  "indexRevision": 4,
+  "indexSha256": "10d97043195f3e0b2dad92943aa6512277a5b0c75501046840843b4a53e04c6a",
+  "searchMode": "literal_all_tokens_id_order",
+  "bounds": {
+    "queryCodePoints": 240,
+    "queryTokens": 8,
+    "defaultPageSize": 10,
+    "maxPageSize": 25,
+    "maxDocumentBytes": 131072,
+    "snapshotIdCharacters": 256,
+    "cursorCharacters": 1024,
+    "recordIdCharacters": 64
+  },
+  "limitations": [
+    "Complete catalogue coverage is not comprehensive domain coverage, current source facts or verified outcomes. Read full notes and their evidence and rights limits.",
+    "This is a small, deliberately selected seed collection, not comprehensive coverage, universal best practices or an independent impact assessment. Historical evaluations do not establish current programme operation; candidate patterns are ItF interpretations, not practitioner-validated findings.",
+    "Food systems are not represented in this seed. The proposed WFP Purchase for Progress case was omitted because its programme/theory and evaluation texts could not be inspected within the bounded retrieval attempt; this is not a finding of ineffectiveness or absence of worthwhile food-system work.",
+    "L001, L002 and L003 share a backing document. Search within that document may match text outside the requested lens section; the anchor identifies the requested section, but detail returns the full shared document with its common caveats."
+  ],
+  "records": [
+    {
+      "id": "C001",
+      "kind": "case",
+      "title": "Ahmedabad Heat Action Plan",
+      "recordRevision": 1,
+      "documentPath": "references/library/cases/ahmedabad-heat-action-plan.md",
+      "contentScope": "record_document",
+      "anchor": null,
+      "discoveryText": "Climate adaptation, public health, municipal coordination. Source-published logic model; programme-linked observational mortality evaluation, with non-significant and sensitivity results retained.",
+      "discoverySource": "references/library/README.md#seed-records",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/cases/ahmedabad-heat-action-plan.md",
+      "contentMarkdown": "# C001 — Ahmedabad Heat Action Plan\n\n**Record revision 1; sources inspected 2026-11-08.** Domains: climate adaptation,\npublic health, municipal coordination. Historical case, not a current operating\nstatus check or a transferable estimate of lives saved.\n\n## Context and theory provenance\n\nFollowing severe heat in Ahmedabad, India, municipal, public-health, research and\ncivil-society partners developed a heat action plan, piloted in 2013 and fully\nimplemented in 2014. The development account describes willing municipal leadership,\nexisting disaster-response capacity and trusted local partners as part of the setting.\n\n**Source-published logic model:** S1 section 3.1 describes assumptions connecting\nunder-recognised heat risk, risk information, management strategies and health\ncapacity to lower heat risk and longer-term adaptation. The short pathway here\nis an original paraphrase of that account, not a copied diagram or inspection of\nthe original plan PDF:\n\nLocal risk understanding and forecasts → warnings connected to public outreach,\npreparedness and health-system response → possible reduction in harmful exposure\nand health consequences. Effects depend on people and institutions being able to\nact; mentioning an action in the model does not establish its delivery or coverage.\n\n## Findings and limits\n\n- **Design account, S1 sections 2.6 and 3.5:** warning levels were connected to\n  interagency responsibilities, public communication and clinical capacity. A\n  tabletop exercise exposed coordination issues and informed revisions. This is\n  programme-reported implementation learning, not an isolated causal test.\n- **Observational evaluation, S2:** the study compared April–June 2007–2010 with\n  2014–2015, excluding development years. It reported a weaker post-plan relationship\n  between heat and all-cause mortality and modelled avoided mortality. This is not\n  a register of identified people saved or a randomised causal estimate.\n- **Qualifying evidence, S2 Table 1 and Discussion:** post/pre warning-category\n  mortality-rate comparisons were not statistically significant. Removing the\n  exceptional 2010 season from the baseline left a declining trend but no significant\n  differences. Do not headline only the more positive modelled result in Table 2.\n- There was no contemporaneous untreated-city comparator. Secular changes, population\n  estimates, cooling/housing access, pollution, seasonal timing and other factors\n  limit attribution. Component effects, equitable reach, benefits after 2015 and\n  transfer to another city were not established by these inspected sources.\n\nThe authors of both papers include programme participants and overlapping teams.\nThe evaluation reports NIH/CDKN support and funder non-involvement; conflict\ndeclarations do not establish reviewer independence. This note does not label\nthe evaluation independent or reanalyse its mortality data.\n\n## Pattern connections and local questions\n\n**ItF interpretation:** C001 revision 1 informs [P001 revision 1](../patterns/response-behind-the-channel.md)\nthrough the reported connection between warnings, responsibilities and response\ncapacity; no individual ingredient's mortality effect was isolated. It also informs\n[P002 revision 1](../patterns/keep-outcomes-distinct.md) through the distinction\nbetween preparedness, modelled associations and causal protection.\n\nFor transfer, examine local heat/humidity, lead time, authority, trusted relationships,\nhealth capacity and residents' actual options. Advice to stop outdoor work is not\nautomatically usable by someone who cannot afford to do so. Do not copy thresholds\nor effect sizes solely because another place also experiences heat.\n\nOptional [L001/L002 questions, revision 1](../lenses.md): whose safety and livelihood\nconstraints shape the plan; who can act on a warning; and which ecological/resource\neffects of protective measures need examination? These questions are not evidence\nof full Doughnut or Planetary Boundaries conformance.\n\n## Sources, inspection and rights\n\n- **S1:** Knowlton et al. (2014-03-25), [Development and Implementation of South Asia's First Heat-Health Action Plan in Ahmedabad](https://pmc.ncbi.nlm.nih.gov/articles/PMC4024996/),\n  DOI 10.3390/ijerph110403473. Inspected article text, especially sections 1.3,\n  2.6, 3.1, 3.5, 3.7/Table 1 and author/funding/rights statements. Original plan,\n  supplementary logic-model graphic and underlying linked studies not inspected.\n- **S2:** Hess et al. (2018-11-01), [Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/),\n  DOI 10.1155/2018/7973519. Inspected methods, results/Tables 1–2, discussion,\n  affiliations, funding and rights; no raw-data or independent sensitivity reanalysis.\n\nS1 states CC BY 3.0, but some graphics carry separate permission credits. S2 states\na Creative Commons Attribution licence; its version was not established from the\ninspected notice. No source text, graphics or datasets are bundled. Original\nsource-linked paraphrases here do not extend a source licence to other assets.\n",
+      "contentSha256": "c9d6c060c18ad4f0bc2b4b0632c943fc8e99f2b055ddc46ff0594555e014bd0d",
+      "coLocatedIds": [
+        "C001"
+      ],
+      "available": true
+    },
+    {
+      "id": "C002",
+      "kind": "case",
+      "title": "Making All Voices Count",
+      "recordRevision": 1,
+      "documentPath": "references/library/cases/making-all-voices-count.md",
+      "contentScope": "record_document",
+      "anchor": null,
+      "discoveryText": "Civic technology, accountability, public services. Published theory and publisher-reported learning; full evaluation/synthesis reports not inspected. Not a verified effectiveness case.",
+      "discoverySource": "references/library/README.md#seed-records",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/cases/making-all-voices-count.md",
+      "contentMarkdown": "# C002 — Making All Voices Count\n\n**Record revision 1; sources inspected 2026-11-08.** Domains: civic technology,\naccountability, public-service relationships. **Theory and reported-learning case:**\nthe published theory and publisher summaries were inspected, not full evaluation\nreports. No programme-wide effectiveness conclusion is supported here.\n\n## Context and theory provenance\n\nMaking All Voices Count was a multi-country programme operating in 2013–2017,\nimplemented by Hivos, Ushahidi and the Institute of Development Studies (IDS).\nTechnology was intended to add value to wider citizen-voice and accountability\napproaches, not replace those relationships.\n\n**Published programme theory:** S1's June 2015 account describes grants/support →\ninnovation and research/learning → uptake by decision-makers, citizen/government\nengagement and further innovation → improved relationships and dialogue/co-governance\n→ contribution to people's ability to hold institutions to account. This is an\noriginal paraphrase of contemporaneous published prose, not a reconstruction\npresented as the original 2013 theory or a reproduced ToC diagram.\n\nThe theory itself asks about government responsiveness and exclusion. Those\nquestions and expected changes are not evidence that they occurred.\n\n## Reported learning and limits\n\n- **S2 publisher summary:** the final synthesis reappraises earlier technology\n  optimism using programme research and experience. Its stated source volume is\n  not a count of independent experiments or an impact estimate.\n- **S3 publisher summary of a seven-project mHealth review:** reported findings\n  emphasise existing community groups, health-worker involvement, allies able to\n  change services, and offline spaces/relationships alongside digital feedback.\n  The summary explicitly describes limits to technology without meaningful citizen\n  engagement and relationships with government actors.\n- These are the publisher's accounts of reported findings, not this note author's\n  verification of the full reports' methods or underlying cases. No causal success\n  rate, distributional effect, durable accountability gain or quantified harms\n  estimate was verified. Responsiveness to a service issue is not automatically\n  enforceable or sustained accountability.\n\nIDS was a programme implementing/research partner. Programme funders included\nOmidyar Network, Sida, UK aid/DFID and USAID. Full report-specific author interests,\nreviewer relationships and detailed methods were not established. Do not label\nthe summaries independent evaluations or seven independent replications.\n\n## Pattern connections and local questions\n\n**ItF interpretation:** C002 revision 1 informs [P001 revision 1](../patterns/response-behind-the-channel.md)\nthrough the reported need for relationships with actors able to respond, not\nthrough proof of a universally sufficient response model. It informs\n[P002 revision 1](../patterns/keep-outcomes-distinct.md) because a working feedback\nchannel or increased participation does not establish accountability.\n\nFor local adaptation, examine who is safe to speak, whose voice is filtered,\nwho has authority and incentives to act, and whether offline channels already\nwork better. Digital inclusion does not settle power, reprisal or institutional\ncapture. Do not assume community consensus or an available government ally.\n\nOptional [L001/L002 questions, revision 1](../lenses.md): whose needs and influence\nshape the channel; who bears participation/response costs; and what environmental\neffects of the technical infrastructure remain unassessed? These are questions,\nnot claims that the programme implemented either framework.\n\n## Sources, inspection and rights\n\n- **S1:** programme account, 2015-06-11, [Unpacking Making All Voices Count's Research & Evidence Strategy](https://www.makingallvoicescount.org/news/unpacking-making-all-voices-counts-research-evidence-strategy/).\n  Inspected theory prose, research themes and partner/funder information; the linked\n  strategy document and ToC graphic were not inspected.\n- **S2:** [Appropriating technology for accountability: messages from Making All Voices Count](https://www.makingallvoicescount.org/publication/appropriating-technology-accountability-messages-making-voices-count-2/),\n  publisher page added 2018-01-21. Inspected summary and report-outline metadata\n  only; **not the full synthesis**. Repository discovery metadata gave a different\n  January publication date and a later migration date; no new report edition was\n  inferred. Full-text retrieval was stopped after one alternative route failed.\n- **S3:** [ICT-facilitated accountability and engagement in health systems](https://www.makingallvoicescount.org/publication/ict-facilitated-accountability-engagement-health-systems-review-making-voices-count-mhealth-accountability-projects/),\n  publisher page added 2017-07-10. Inspected publisher description and key-findings\n  summary only; **not the full 40-page review**.\n\nNo explicit content reuse licence was observed on the inspected pages; a linked\nreport's discovery licence metadata is not treated as a checked PDF licence.\nNo diagrams, photographs, reports or long extracts are reproduced. These related\nprogramme accounts are not independent corroborating studies. The stopped access\nroute remains stopped; missing full reports are a limitation, not permission for\nnew retrieval tooling or an unsupported absence claim.\n",
+      "contentSha256": "3213a726b9bdcb61274c51d2837757f8a1edb90c99221c6dbf0d9ed967a91cde",
+      "coLocatedIds": [
+        "C002"
+      ],
+      "available": true
+    },
+    {
+      "id": "C003",
+      "kind": "case",
+      "title": "Teaching at the Right Level",
+      "recordRevision": 1,
+      "documentPath": "references/library/cases/teaching-at-the-right-level.md",
+      "contentScope": "record_document",
+      "anchor": null,
+      "discoveryText": "Education, foundational learning, implementation. Reconstructed short pathway from published programme mechanisms; randomised delivery-package evaluations with positive and null variants.",
+      "discoverySource": "references/library/README.md#seed-records",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/cases/teaching-at-the-right-level.md",
+      "contentMarkdown": "# C003 — Teaching at the Right Level in India\n\n**Record revision 1; sources inspected 2026-11-08.** Domains: education,\nfoundational learning, public-service implementation. Historical tested delivery\npackages, not a universal effect size or verification of all later scale-up.\n\n## Context and theory provenance\n\nPratham's Teaching at the Right Level (TaRL) addresses foundational learning gaps\namong children who may be in higher grades without corresponding reading/arithmetic\nskills. The inspected work concerns Indian implementations, principally children\nin grades 3–5, as a complement to normal schooling rather than permanent tracking.\n\n**Published programme mechanism; reconstructed short ToC:** assess foundational\nlearning → temporarily regroup by learning level → provide appropriate activities\nand repeated assessment → improve basic skills. Protected instructional time,\npractical support and delivery arrangements help make the approach an actual\npractice. This chain is this note author's reconstruction from S1/S2, not a\nseparately inspected original pre-intervention ToC document.\n\n## Findings and limits\n\n- **S2 randomised evaluations:** delivery variants had materially different results.\n  Haryana's supported government model improved reading; it targeted reading, so\n  its null maths result is not a failed maths-treatment claim. Uttar Pradesh's\n  intensive camps improved reading and maths in the tested settings.\n- Some teacher-training/materials variants in Bihar and Uttarakhand did not show\n  statistically significant learning gains. A Bihar volunteer-delivery variant\n  did improve learning. These are not a single success/failure result for a state.\n- The Uttar Pradesh materials-only arm had a small statistically significant maths\n  effect but no significant language effect (S2 Table 3). Preserve this exception\n  to the broad claim that materials alone never improve learning.\n- Programme/process evidence suggests protected time and practical support helped\n  sustain implementation. Trials tested bundles, not separate randomised effects\n  of mentoring, regrouping, materials and time individually. The support explanation\n  is a process interpretation, not proof of each component's universal necessity.\n\nStudies differ in setting, baseline learning, attendance, delivery and data quality.\nS2 reports baseline-data problems and differing attrition; these were not independently\nreanalysed here. Findings concern basic learning during study follow-up, not every\neducational goal, long-term earnings, permanent retention or all later beneficiaries.\nStudy-unit effect sizes should not be used as a cross-state or cross-domain ranking.\n\nS1 is a synthesis by a long-term research/design partner. S2 explicitly discloses\nthat coauthor Rukmini Banerji, Pratham CEO, participated in design, implementation\nand final review, but not collection/analysis. Funding included Hewlett Foundation,\n3ie, Government of Haryana and CLEAR. This is not a wholly implementer-independent\nauthor team. The inspected NBER working paper explicitly says it was not peer\nreviewed as an official NBER publication; later journal publication does not\nretroactively change the status of the inspected edition.\n\n## Pattern connections and local questions\n\n**ItF interpretation:** C003 revision 1 informs [P001 revision 1](../patterns/response-behind-the-channel.md)\nthrough the need to make assessment information usable in actual teaching routines.\nIt informs [P002 revision 1](../patterns/keep-outcomes-distinct.md) through differences\nbetween distributing materials, changing classroom practice and measured learning.\nNeither link isolates a universal teaching or organisational mechanism.\n\nAsk what instructors can actually do, what routines and authority support it,\nwhose needs the assessment recognises, and how adaptation affects inclusion.\nDo not transplant particular camp schedules, assume unpaid volunteers are available,\nor substitute test performance for all educational purposes.\n\nOptional [L001/L002 questions, revision 1](../lenses.md): who receives useful teaching\nand influence over it; who bears teaching/care costs; and which material/ecological\neffects remain unassessed? No full framework implementation is inferred.\n\n## Sources, inspection and rights\n\n- **S1:** J-PAL, [Teaching at the Right Level to improve learning](https://www.povertyactionlab.org/case-study/teaching-right-level-improve-learning),\n  last updated August 2022. Inspected programme mechanism, research synthesis,\n  delivery models and references. The page says initially published September 2019\n  while its suggested citation gives 2018; the update date is used here, not a new\n  research-edition claim. Linked individual studies were not all inspected.\n- **S2:** Banerjee, Banerji, Berry, Duflo, Kannan, Mukherji, Shotland and Walton,\n  [Mainstreaming an Effective Intervention](https://www.nber.org/system/files/working_papers/w22746/w22746.pdf),\n  NBER Working Paper 22746, October 2016, DOI 10.3386/w22746. Inspected design,\n  results/process discussion, Tables 3 and 5, attrition and conflict/funding notices;\n  no independent reanalysis. Related later journal text was not substituted for\n  the edition actually inspected.\n\nNo explicit reuse licence was observed on S1. S2 states author copyright and all\nrights reserved with limited quotation permission, not general PDF redistribution.\nNo images, teaching materials, source PDFs, tables or long extracts are bundled.\n",
+      "contentSha256": "b960dcc7da7b3daa083713bb9e121fb9302d0f108794d625cd744b42cda26c72",
+      "coLocatedIds": [
+        "C003"
+      ],
+      "available": true
+    },
+    {
+      "id": "C004",
+      "kind": "case",
+      "title": "At Home/Chez Soi",
+      "recordRevision": 1,
+      "documentPath": "references/library/cases/at-home-chez-soi.md",
+      "contentScope": "record_document",
+      "anchor": null,
+      "discoveryText": "Housing, mental health, supported participation. Reconstructed pathway from published model; randomised housing/support comparison with different findings across outcomes.",
+      "discoverySource": "references/library/README.md#seed-records",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/cases/at-home-chez-soi.md",
+      "contentMarkdown": "# C004 — At Home/Chez Soi Housing First demonstration\n\n**Record revision 1; sources inspected 2026-11-08.** Domains: housing, mental\nhealth, supported participation. Historical Canadian demonstration, not a claim\nabout current housing supply or a universal financial return.\n\n## Context and theory provenance\n\nThe Mental Health Commission of Canada (MHCC) implemented a Health Canada-funded\ndemonstration with local providers in five cities. The national analysis covered\n2,148 recruited adults experiencing homelessness/precarious housing and a qualifying\nmental disorder, followed for two years during 2009–2013 data collection. This\nwas not a representative sample of everyone with housing needs.\n\n**Published intervention model; reconstructed short ToC:** immediate subsidised\nhousing, choice, tenancy rights and separation from compulsory treatment, with\nongoing support matched to need → earlier access and retention → possible further\nrecovery, functioning and quality-of-life benefits. S1 describes the model; the\nshort chain here is our reconstruction, not a reproduced original logic-model\ndiagram. Voluntary treatment does not mean there were no rent/contact conditions.\nDo not turn the tested housing-and-support bundle into \"housing alone cures illness.\"\n\n## Findings and limits\n\n- **S2, printed p.17:** Housing First participants spent an average 73% of time\n  stably housed versus 32% under treatment as usual over two years. This is share\n  of time, not share of participants permanently cured of homelessness. The\n  comparator included available services, not an absence of care.\n- **S2, pp.27–29:** quality of life and functioning improved more under Housing\n  First, but added gains were smaller than housing gains. Mental-health symptoms\n  and substance-use problems improved similarly in both groups; Housing First\n  did not appear to accelerate those changes over this period. This is not proof\n  that housing has no health value or nobody experienced clinical benefit.\n- Some participants needed different/more structured support; qualitative accounts\n  included isolation. Average cost offsets did not cover intervention costs;\n  avoided service use is not automatically a cash saving in government budgets.\n  Do not claim the model always pays for itself.\n\nRandomisation supports attribution to the combined offer/support package in the\nsample, not separate causal effects of tenancy choice, subsidies or support models.\nInterviews were unblinded, much information was self-reported and final follow-up\nwas unequal. No independent reanalysis or later-evidence review was performed.\n\nS1 includes MHCC staff on the research team; S2 is by the national research team\nand published by MHCC. Health Canada reported no design/analysis/publication role,\nbut MHCC employees participated in research activities, with university investigators\nholding ultimate authority. Disclosures and journal peer review do not establish\nfull evaluator/implementer independence for the whole demonstration.\n\n## Pattern connections and local questions\n\n**ItF interpretation:** C004 revision 1 informs [P002 revision 1](../patterns/keep-outcomes-distinct.md)\nbecause a strong housing-stability result coexists with different clinical and\nfinancial findings. It is not a causal test of the generalised pattern.\n\nA distinct case-level hypothesis is that removing a readiness gate while providing\na concrete resource and continuing support can change access. Do not infer from\nthis package that removing every condition, or providing housing without support,\nwill have the same results. Housing stock, affordable tenancies, rights, actual\nstaff capacity, cultural fit and participant choice matter for adaptation.\n\nOptional [L001/L002 questions, revision 1](../lenses.md): whose housing/security\nneeds are met, who retains choice and bears costs, and which material/environmental\neffects of housing provision remain unexamined? Social findings alone do not\nestablish ecological performance or complete Doughnut conformance.\n\n## Sources, inspection and rights\n\n- **S1:** Goering et al., [At Home/Chez Soi trial protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC3221290/),\n  BMJ Open 2011;1:e000323, published 2011-11-14, DOI 10.1136/bmjopen-2011-000323.\n  Inspected model, interventions/Table 2, design, outcomes, affiliations, ethics\n  and funding/conflict statements. A protocol published during implementation is\n  not evidence of registration before first enrolment; original diagram not inspected.\n- **S2:** Goering et al., MHCC, [National At Home/Chez Soi Final Report](https://mentalhealthcommission.ca/wp-content/uploads/2021/09/mhcc_at_home_report_national_cross-site_eng_2_0.pdf),\n  2014. Inspected summary, housing/clinical/cost findings and methods, especially\n  printed pp.17–30, 36–38 and 43–44. The hosting URL's 2021 date is not a new study\n  edition. Not every instrument/appendix was audited.\n\nS2 bears ©2014 MHCC; no open reuse licence was established for that report.\nDo not assume one source's licence clears another. No source PDFs, photographs,\nlogic-model graphics or tables are redistributed; this is original attributed prose.\n",
+      "contentSha256": "270932bf7853e1e25b8e50c931ab4066c1bd8dcf032a03e1130f2d433d06e680",
+      "coLocatedIds": [
+        "C004"
+      ],
+      "available": true
+    },
+    {
+      "id": "C005",
+      "kind": "case",
+      "title": "Rural Mali CLTS",
+      "recordRevision": 1,
+      "documentPath": "references/library/cases/mali-community-led-sanitation.md",
+      "contentScope": "record_document",
+      "anchor": null,
+      "discoveryText": "Public health, sanitation, collective action. Reconstructed pathway; cluster-randomised trial with increased uptake, primary health null findings, qualified secondary gains and ethical concerns.",
+      "discoverySource": "references/library/README.md#seed-records",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/cases/mali-community-led-sanitation.md",
+      "contentMarkdown": "# C005 — Community-led total sanitation in rural Mali\n\n**Record revision 1; sources inspected 2026-11-08.** Domains: public health,\nsanitation, collective action. Mixed-results trial, not a general endorsement of\nshame-based mobilisation, subsidy-free provision or health effects everywhere.\n\n## Context and theory provenance\n\nThe Koulikoro sanitation directorate and UNICEF implemented community-led total\nsanitation (CLTS) in small rural villages with relatively low latrine coverage.\nA cluster-randomised study allocated 121 villages to intervention/control; baseline\nwas in 2011 and follow-up in 2013, roughly 18 months after completion. Households\nwith children under ten were enrolled; this was not an urban or nationwide sample.\n\n**Published rationale; reconstructed short ToC:** participatory mapping, contamination\ndemonstrations, public commitments, committees and repeated follow-up → building\nand using latrines/changing sanitation practices → less exposure → possible health\nand growth gains. S1/S2 describe the rationale and intervention; this chain is\nour reconstruction, not inspection of the original CLTS handbook or a verified\npre-intervention ToC document. No household hardware/financial subsidy was supplied;\nthat does not make delivery or household labour cost-free.\n\n## Findings and limits\n\n- **S1:** private-latrine access and reported sanitation behaviours improved under\n  the tested package. Government open-defecation-free certification did not mean\n  measured access/behaviour was complete or facilities were safely managed.\n- **Primary diarrhoea outcome:** the trial did not detect a reduction at follow-up.\n  This is not proof of equivalence or no possible effect in another season/context.\n- **Secondary growth outcomes:** linear-growth measures improved, particularly for\n  younger children, but overall weight-for-age and overall underweight findings\n  were not statistically significant. Do not collapse different growth outcomes\n  into a universal child-health benefit or claim that mediation was demonstrated.\n- Follow-up was in the dry season; illness and behaviours were largely reported\n  by carers, while anthropometry was measured. Missingness, baseline imbalance,\n  multiple comparisons and untested biological pathways limit interpretation.\n  Exploratory caregiver-attributed mortality findings are not a robust lives-saved\n  estimate; all-cause child mortality did not differ.\n- S1's Table 2 has an internal control-group latrine numerator inconsistency versus\n  the abstract/narrative. This note does not silently recompute it or rely on that\n  inconsistent count for a new estimate.\n\nThe intervention used shame/disgust as well as pride/dignity and public commitments.\nS1 discusses concerns about poor households. Benefits on some outcomes do not settle\nvoluntariness, coercion, dignity, poverty or exclusion. These concerns are reasons\nto question transfer, not tactics recommended by ItF.\n\nAcademic evaluators worked with Great Mali, whose data-collection leader was a\ncoauthor; implementation was by government/UNICEF. The Gates Foundation funded\nthe evaluation, with non-involvement and no-competing-interest statements reported.\nOrganisational separation does not establish complete reviewer independence.\nS2 comes from the lead evaluator's institution and is not another independent trial.\n\n## Pattern connections and local questions\n\n**ItF interpretation:** C005 revision 1 informs [P002 revision 1](../patterns/keep-outcomes-distinct.md)\nbecause latrine uptake, recalled diarrhoea, growth and certification did not all\nmove together. The trial tested a package, not a general claim that mobilisation\nor local construction necessarily produces health gains.\n\nFor adaptation, examine practical household constraints, facility quality, water\nand hygiene, maintenance, local norms and safe refusal. Do not assume everyone\ncan build/pay, prefer subsidy-free models by default, treat certification as\nelimination, or transfer results to coercive implementation or dense urban settings.\n\nOptional [L001/L002 questions, revision 1](../lenses.md): whose health, dignity and\nlabour count; who bears costs and can refuse; and what water/material/ecological\neffects need examination? An original lens question does not validate this programme\nor establish conformance with either framework.\n\n## Sources, inspection and rights\n\n- **S1:** Pickering, Djebbari, Lopez, Coulibaly and Alzua, [Effect of a community-led sanitation intervention on child diarrhoea and child growth in rural Mali](https://archive.ids.ac.uk/clts/sites/communityledtotalsanitation.org/files/RCT_CLTS_Mali_2015.pdf),\n  Lancet Global Health 2015;3:e701–e711, DOI 10.1016/S2214-109X(15)00144-8.\n  Inspected the article, especially methods, Tables 2–4, discussion and disclosures.\n  This public archived copy was inspected after the canonical publisher page was\n  inaccessible; supplements, registry history and original handbook were not inspected.\n- **S2:** Stanford Woods Institute, [Better Sanitation without Subsidies](https://woodsinstitute.stanford.edu/system/files/publications/Woods%20WHD%20Mali%20Pickering%20Research%20Brief%20v06%20%281%29%20%281%29.pdf),\n  four-page research brief. Displayed Summer 2015, but its footer cites an October\n  2015 publication date. Preserve this inconsistency; it is a derivative account\n  of S1, not independent corroboration or verified prospective publication timing.\n\nS1 states CC BY-NC-ND in the inspected PDF; its licence version was not established\nfrom that notice. S2 has no observed reuse licence and contains identifiable photos.\nNo source PDFs, photos, tables or adapted diagrams are bundled. An unpublished\ndraft surfaced in discovery with a do-not-distribute/cite notice and was not used.\n",
+      "contentSha256": "9bb707dfbbecaef8357b7846d3dfa5a932f2be7c877a439086e482f2863558fe",
+      "coLocatedIds": [
+        "C005"
+      ],
+      "available": true
+    },
+    {
+      "id": "P001",
+      "kind": "pattern",
+      "title": "Put usable response capacity behind information",
+      "recordRevision": 1,
+      "documentPath": "references/library/patterns/response-behind-the-channel.md",
+      "contentScope": "record_document",
+      "anchor": null,
+      "discoveryText": "An intervention/coordination hypothesis informed by C001–C003, not proof that information is never useful alone or a common component was causally isolated.",
+      "discoverySource": "references/library/README.md#seed-records",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/patterns/response-behind-the-channel.md",
+      "contentMarkdown": "# P001 — Put usable response capacity behind information\n\n**Candidate pattern, record revision 1, prepared 2026-11-08.** Case-informed ItF\ninterpretation, not a validated intervention, universally necessary component or\nclaim that the source programmes used this name.\n\n## Context and recurring problem\n\nA contribution supplies warnings, feedback or assessments with an intended effect\nbeyond transmitting information. People or institutions must do something different,\nbut the means, authority, relationships or time to respond may be missing.\n\n## Forces\n\n- A new channel, dashboard or assessment is visible and easier to deliver/count\n  than changes in everyday practice or institutional response.\n- Information may reach someone without the resources, power, safety or incentives\n  to act. Adding messages can increase frontline burden rather than resolve it.\n- Established relationships can make action possible while also filtering whose\n  needs count, excluding people or consolidating gatekeeper power.\n\n## Adaptable response\n\nWhile developing the contribution, examine how information could become usable\naction: who can respond, what they can actually do, whose agreement is needed,\nwhat time/resources and relationships it requires, and how the people affected\ncan influence or contest the response. Work through an existing useful arrangement\nwhere possible, rather than assuming a new platform creates capacity.\n\nKeep a proposed role separate from an accepted responsibility. A warning or\nfeedback channel should not imply that support is available when it is not.\nThis is a question about the contribution's mechanism, not permission to contact\npeople, collect more data, promise services or assign work.\n\n## Case basis and counterweight\n\nAll links below refer to case-record revision 1. They support examination of the\nhypothesis, not a common component-specific causal estimate:\n\n| Case | What informs the candidate | What is not established |\n|---|---|---|\n| [C001 — Ahmedabad](../cases/ahmedabad-heat-action-plan.md) | Published model and implementation account link warnings with responsibilities, outreach and health capacity; coordination was revised after an exercise. | The mortality evaluation is observational and cannot isolate the response arrangement's causal effect. |\n| [C002 — Making All Voices Count](../cases/making-all-voices-count.md) | Publisher-reported learning stresses offline relationships and actors able to respond to citizen feedback. | Full reports were not inspected; this is not a verified sufficient recipe for accountability or protection from reprisals. |\n| [C003 — TaRL](../cases/teaching-at-the-right-level.md) | Contrasting delivery packages and process evidence connect assessment with protected teaching practice and practical support. | No factorial test isolates time, mentoring or assessment; some materials-only results were positive, so a blanket \"information alone never helps\" rule is wrong. |\n\nThese are different mechanisms and evidence types. Municipal response to heat,\npolitical accountability and classroom instruction are not interchangeable because\nall involve information. Transfer requires explaining the locally relevant actors,\nrelationships and constraints rather than copying the package or claiming recurrence\nproves effectiveness.\n\n## Consequences, failure conditions and alternatives\n\nThe approach may reveal that no credible response is presently available. Narrow\nthe promise or reconsider the contribution rather than fabricating an owner or\nshifting responsibility to people without options. More process, central control,\nsurveillance or unpaid coordination can cause harm. Some information has legitimate\nvalue in its own right without any promised downstream response; do not impose\ninstitutional arrangements on that different purpose.\n\n## Language connections and framework questions\n\n**Complements [P002 revision 1](keep-outcomes-distinct.md):** a plausible response\narrangement does not establish that the intended benefit occurred. Conversely,\nmeasuring a channel's use does not establish an adequate response arrangement.\n**Potential tension:** measurement/reporting demands added under P002 can consume\nthe response capacity this pattern is trying to make real; use proportionate evidence.\n\nOptional [L001 revision 1](../lenses.md#l001--doughnut-economics) asks whose needs,\nvoice and costs shape the arrangement. [L002 revision 1](../lenses.md#l002--planetary-boundaries)\ncan expose relevant environmental burdens, without inventing a local allocation\nof global boundaries. These are authored inquiry links, not empirical support or\nsource-author endorsement.\n",
+      "contentSha256": "9d06b316ef37d0623ff6257a97e47a26e9dcb1a5fb5edf5a2b1e69055eeb5958",
+      "coLocatedIds": [
+        "P001"
+      ],
+      "available": true
+    },
+    {
+      "id": "P002",
+      "kind": "pattern",
+      "title": "Keep distinct outcomes distinct",
+      "recordRevision": 1,
+      "documentPath": "references/library/patterns/keep-outcomes-distinct.md",
+      "contentScope": "record_document",
+      "anchor": null,
+      "discoveryText": "A learning/design pattern motivated by the different findings across C001–C005, not a reason to dismiss a meaningful outcome or require maximal measurement.",
+      "discoverySource": "references/library/README.md#seed-records",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/patterns/keep-outcomes-distinct.md",
+      "contentMarkdown": "# P002 — Keep distinct outcomes distinct\n\n**Candidate learning/design pattern, record revision 1, prepared 2026-11-08.**\nCase-informed ItF interpretation, not an evaluated programme package, success\nrating or claim that the original authors used this pattern name.\n\n## Context and recurring problem\n\nA contribution plausibly serves several purposes, or a theory links one change\nto another. An encouraging result, certification or attractive headline is used\nto imply that all the intended benefits occurred. An equally misleading response\nis to dismiss a meaningful result because a different benefit was not demonstrated.\n\n## Forces\n\n- Useful progress needs to be recognisable, while source findings often differ\n  by outcome, population, period and method.\n- Easily counted delivery or uptake can displace harder questions about benefit.\n- Funding and communication incentives favour one clean story; measurement also\n  costs time and can place burdens on people doing or experiencing the work.\n\n## Adaptable response\n\nName the distinct intended changes and their proposed relationships. Keep clear\nwhat was delivered, what changed, for whom and over which period, and which\nfurther links remain assumptions. Let mixed evidence inform adaptation rather\nthan filling causal gaps with optimism or declaring the whole contribution worthless.\n\nMeasure or investigate only what the purpose and stakes justify, using existing\nappropriate evidence first. Keep uncertainty when a link cannot proportionately\nbe examined. A useful measured outcome can remain valuable in its own right;\nhousing stability, for example, need not be reduced to a tool for clinical improvement.\n\n## Case basis and counterweight\n\nAll links refer to case-record revision 1. These contrasting findings motivate\nthe learning pattern; no study randomised use of P002 itself:\n\n| Case | What must remain distinct |\n|---|---|\n| [C004 — Housing First](../cases/at-home-chez-soi.md) | Substantially more stable housing, smaller added quality-of-life/functioning gains, similar clinical-symptom changes between groups, and heterogeneous cost offsets. A housing benefit is not automatic clinical recovery or a universal cash saving. |\n| [C005 — Mali CLTS](../cases/mali-community-led-sanitation.md) | Increased latrine access and incomplete measured behaviour change despite government certification, no detected primary diarrhoea reduction, and positive but qualified secondary linear-growth findings. Gains do not settle coercion or dignity concerns. |\n| [C001 — Ahmedabad](../cases/ahmedabad-heat-action-plan.md) | Implemented response measures, a post-plan mortality association, modelled avoided mortality and nonsignificant/sensitivity results. None is a count of identified people causally saved by the plan. |\n| [C003 — TaRL](../cases/teaching-at-the-right-level.md) | Materials distribution, actual teaching practice, reading and maths effects, and tested delivery packages. Positive and null variants do not justify one result for every implementation or educational purpose. |\n| [C002 — Making All Voices Count](../cases/making-all-voices-count.md) | A channel's existence, participation, service responsiveness and durable accountability. Inspected summaries provide reported learning, not verified effects on all those outcomes. |\n\nNull findings are not proofs of equivalence or no possible effect. Secondary,\nexploratory, observational and randomised results retain their different meanings.\nThe cases are not commensurate inputs to an impact score or a domain ranking.\n\n## Consequences, failure conditions and alternatives\n\nThis approach can support a narrower honest claim, a revised pathway or recognition\nthat the work serves a different purpose than first assumed. It must not become\nan exhaustive evaluation form, a demand for sensitive data, a condition for essential\nhelp or a way to dismiss outcomes people value because they are hard to quantify.\nWhen an assessment is unnecessary, a plain explanation with limits may be enough.\n\n## Language connections and framework questions\n\n**Complements [P001 revision 1](response-behind-the-channel.md):** examining the\nresponse behind information helps identify missing links, while distinct outcome\nclaims prevent that plausible response from being described as proven benefit.\n**Potential tension:** a burdensome indicator/reporting regime can weaken actual\ndelivery. Proportionate learning, not maximal measurement, is the aim.\n\nOptional [L001 revision 1](../lenses.md#l001--doughnut-economics) asks whether visible\nbenefits conceal unmet social needs, unequal burdens or ecological effects.\n[L002 revision 1](../lenses.md#l002--planetary-boundaries) asks which environmental\npressures were actually examined rather than inferred from a positive label.\nNeither lens supplies an unmeasured outcome, local consent or framework conformance.\n",
+      "contentSha256": "cc963d829099757420fe70071f08423b19e1f7a5373d47cbf6508c35b354acdd",
+      "coLocatedIds": [
+        "P002"
+      ],
+      "available": true
+    },
+    {
+      "id": "P003",
+      "kind": "pattern",
+      "title": "Rehearse the transfer and the claim",
+      "recordRevision": 1,
+      "documentPath": "references/library/patterns/rehearse-transfer-and-claim.md",
+      "contentScope": "record_document",
+      "anchor": null,
+      "discoveryText": "A method proposal inspired by three public teaching exercises. It offers an optional fictional dry run for analogies, missing perspectives and causal claims; it is not an outcome case or a competence assessment.",
+      "discoverySource": "references/library/README.md#seed-records",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/patterns/rehearse-transfer-and-claim.md",
+      "contentMarkdown": "# P003 — Rehearse the transfer and the claim\n\n**Candidate pattern, record revision 1, prepared 2026-11-25.** An ItF interpretation\nof three public teaching exercises. It hasn't been tested with people, it isn't a\nrequired step in the skill, and the exercises' authors haven't endorsed ItF.\n\n## Context and recurring problem\n\nSomeone has an analogy that seems to fit, or a result that looks good, and wants\nto act on it. Reading more principles may not show them what they missed. A short\nrehearsal on made-up material can catch a false match, a skewed sample or an\noverstated cause before anyone's time, safety or money is at stake.\n\n## Forces\n\n- The same words can hide different relationships, purposes, incentives and people.\n- A clear number makes it easy to miss who was left out, who disagreed, and how the\n  person measuring shaped the result.\n- A worked comparison helps someone revise, but it can look like the only right\n  answer, or like proof of skill.\n- Real situations involve consent, relationships and consequences that a solo\n  exercise can't reproduce.\n\n## Adaptable response\n\nWhen it helps with a specific reasoning problem, offer a short dry run. The person\ncan skip it.\n\n1. Use made-up material only.\n2. Let the person try first, then compare their attempt with a worked alternative.\n3. Include a flawed model or claim to fix, and a changed case that makes the first\n   answer less comfortable.\n4. Keep both the first attempt and the revision, and why it changed.\n\nPick only the rehearsal that fits:\n\n- **Transferring an idea.** Compare relationships, not shared words. Write down one\n  way the two situations match and one way they don't. Then propose a small\n  intervention, and something you could observe that would show it's wrong.\n- **Whose experience is missing.** Tell apart who's interested, who has influence,\n  who's in control and who's affected. Check who was counted and how people were\n  invited. Include accounts people can give easily, in proportion. Don't invent\n  agreement, and don't read a declined invitation as having nothing to say.\n- **Claiming a result.** Work out the change that was reported. Then say who it\n  applies to, and whether it shows a cause. Keep the cases left out, the accounts\n  that disagree, and the choices the evaluator made. Finish with what can fairly be\n  said now, and one useful thing to learn next.\n\nWhere it fits, end with a question to test with real people. Don't turn the exercise\ninto a required assessment, and don't ask for real people's records.\n\n## Source basis and relationship to the collection\n\nInspired by three exercises in The Necessary Tangle's practice pack, published\n7 September 2026 and read on 2026-11-25:\n\n- [Transposing theory](https://transduction.systems/systems-thinking/practice/transposing-theory/):\n  abstract a structure, record where it doesn't match, and return to the situation.\n- [Participative inquiry](https://transduction.systems/systems-thinking/practice/participative-inquiry/):\n  check who a satisfaction claim sampled, and tell influence apart from being affected.\n- [Evaluation and reflexivity](https://transduction.systems/systems-thinking/practice/evaluation-and-reflexivity/):\n  separate measured change from cause, keep negative accounts, and look at the\n  evaluator's own influence.\n\nThe exercises have their own scenarios and answers. This note describes the teaching\narrangement they share. It doesn't reproduce their cases, and it doesn't claim their\nauthors support this pattern. The pack calls itself alpha material, not yet reviewed\nby independent teaching specialists.\n\n**Fits with [P001 revision 1](response-behind-the-channel.md):** a rehearsal can show\nwho could respond, and whose view is missing, before an arrangement is proposed. The\nreal arrangement still needs local authority and capacity.\n\n**Fits with [P002 revision 1](keep-outcomes-distinct.md):** the claim rehearsal keeps\nprocess, outcome, who benefits and side effects apart. It doesn't make the exercise\nitself another outcome to measure.\n\n**A different kind of record:** P001 and P002 are hypotheses drawn from historical\ncases. P003 is a method, drawn from teaching exercises.\n\nThe optional [L001 revision 1](../lenses.md#l001--doughnut-economics) lens can help\nask whose needs, costs and influence a rehearsal leaves out.\n[L002 revision 1](../lenses.md#l002--planetary-boundaries) can challenge an analogy\nthat moves environmental harm somewhere else. Neither tests whether the exercises work.\n\n## Consequences, failure conditions and alternatives\n\nA dry run may show the analogy should be dropped or the claim narrowed. That's a good\noutcome. A right answer shows only how someone handled the made-up material. It\ndoesn't show skill with real people, agreement, or impact. A real conversation,\nexisting records or a local method may serve better. Don't use the pattern to make\npeople complete a framework, hand in their answers, or gather more evidence than the\nquestion needs.\n\n## Sources and rights\n\nThe source pages say their original practice material is CC BY-SA 4.0. Linked\nthird-party works keep their own terms, and the source repository's software is MIT.\nThis note is ItF's own paraphrase of the shared method. It copies no case text,\ndiagrams, answers or assets. The linked courses and underlying theory sources weren't\nreviewed. See [SOURCES.md](../../../SOURCES.md).\n",
+      "contentSha256": "e44279a3abd09ff5f55872cdf739cf98bff555a7c0eca736530ab52aa451066a",
+      "coLocatedIds": [
+        "P003"
+      ],
+      "available": true
+    },
+    {
+      "id": "L001",
+      "kind": "lens",
+      "title": "Doughnut Economics",
+      "recordRevision": 1,
+      "documentPath": "references/library/lenses.md",
+      "contentScope": "shared_document",
+      "anchor": "l001--doughnut-economics",
+      "discoveryText": "Consider social needs and ecological limits together, including distribution, participation, power, care and whether growth serves the work. Retain both social foundation and ecological ceiling, rather than using only the convenient half for a particular case. These questions do not establish a complete Doughnut assessment, local agreement, ecological safety or an outcome.",
+      "discoverySource": "references/library/lenses.md#l001--doughnut-economics",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/lenses.md#l001--doughnut-economics",
+      "contentMarkdown": "# Framework lenses for the seed collection\n\n**Record revisions: 1, prepared 2026-11-08.** These are optional original ItF\nquestions informed by the cited frameworks, not official worksheets, comprehensive\nassessments or evidence that a case implements a framework. They do not change\nthe skill's systems/complexity method or introduce Cynefin instructions.\n\nThe [existing framework reference](../frameworks.md) carries fuller source,\nedition, scale and rights limits. Keep a project's own local framework where\nappropriate; no library case or pattern requires adopting either lens below.\n\n## L001 — Doughnut Economics\n\n**Source:** DEAL [Principles & Guidelines](https://doughnuteconomics.org/principles-and-guidelines),\nread 2026-11-08; edition context for the Doughnut itself remains in the dated\n[framework notes](../frameworks.md#candidate-doughnut-economics). The principles\npage is not an immutable edition of every diagram or underlying dataset.\n\n**Purpose:** consider social needs and ecological limits together, including\ndistribution, participation, power, care and whether growth serves the work.\nRetain both social foundation and ecological ceiling, rather than using only\nthe convenient half for a particular case.\n\nOriginal questions that can be applied selectively:\n\n- Whose needs are being served, who defines them and whose view is missing?\n- Who can access the contribution, who bears the costs and who can influence it?\n- What material, energy or ecological effects might extend beyond the immediate\n  benefit? Which have actually been examined and which remain unknown?\n- Does expanding the intervention improve these conditions, or should it change,\n  remain small, be maintained or spread through others?\n\n**Limits:** these questions do not establish a complete Doughnut assessment,\nlocal agreement, ecological safety or an outcome. A positive social finding\ndoes not prove ecological performance, and the absence of ecological evidence\nin a case does not prove either harm or harmlessness. Differences in values\nand accounts must not be replaced by an agent's synthetic consensus.\n\n**Rights:** DEAL tools generally use CC BY-SA 4.0 with stated scope and exceptions;\nstories, external sources and branding have distinct terms. No tools, diagrams,\nstories or assets are imported here. Actual adaptations require their applicable\nattribution/share-alike treatment, not relabelling as MIT. DEAL asks users not\nto generate Doughnut diagrams with AI.\n\n## L002 — Planetary Boundaries\n\n**Source:** Stockholm Resilience Centre's\n[Planetary Boundaries overview](https://www.stockholmresilience.org/research/planetary-boundaries.html),\nas documented in the existing [reference checked 2026-11-05](../frameworks.md#candidate-planetary-boundaries).\nThis record reuses those dated notes; it is not a fresh scientific-literature,\ndataset or displayed-graphic check.\n\n**Purpose:** examine relevant environmental dependencies, interacting pressures\nand possible burden shifting rather than treating a single local output as\nevidence of overall ecological sustainability.\n\nOriginal questions that can be applied selectively:\n\n- Which environmental pressures could plausibly change through this activity,\n  by what mechanism and compared with which alternative?\n- Could reducing one pressure increase another, elsewhere or later?\n- What system boundary, scale, period and evidence would support the specific\n  environmental claim? What cannot be inferred from the available record?\n\n**Limits:** this collection provides no method for assigning local or personal\nshares of global boundaries. Do not invent quotas, use a domain label as proof\nof ecological benefit, or treat one observed outcome as compliance with all\nboundaries. An unmeasured environmental effect remains unassessed.\n\n**Rights:** the existing notes report asset-specific CC BY-NC-ND 3.0 terms for\nthe overview's displayed 2026 graphics, not every source or dataset. None are\nimported, redrawn, translated or adapted here.\n\n## L003 — EAT-Lancet Planetary Health Diet\n\n**Source:** the 2025 EAT-Lancet Commission, \"The EAT–Lancet Commission on healthy,\nsustainable, and just food systems\", *The Lancet*, October 2025\n([10.1016/S0140-6736(25)01201-2](https://doi.org/10.1016/S0140-6736(25)01201-2)),\nas presented in EAT's [2025 Summary Report](https://eatforum.org/eat-lancet/summary-report/)\n(English PDF created 2026-04-29), read 2026-11-11. The full Lancet paper was not read.\nIt updates the 2019 Commission, \"Food in the Anthropocene\"\n([10.1016/S0140-6736(18)31788-4](https://doi.org/10.1016/S0140-6736(18)31788-4)).\n\n**Purpose:** for work that touches food, whether growing, processing, selling,\ncooking or giving it, consider health, environmental limits and fairness together.\nThe Commission has three parts: a reference diet (a flexible pattern of food-group\nranges, at about 2,400 kcal a day for adults), food's share of the nine planetary\nboundaries, and nine social foundations. The foundations are affordable healthy\ndiets, healthy food environments, non-toxic environments, a safe climate, living\nwages, meaningful representation, civil and political freedoms, freedom from\ncorporate control, and non-discrimination.\n\nOriginal questions that can be applied selectively:\n\n- Does the work change what people eat, or what's available and affordable to them?\n  Compared with what?\n- Can the people it serves afford a healthy diet, and who bears the cost of change?\n- Which food-related environmental pressures could change, such as land, water,\n  nitrogen, phosphorus, climate or biodiversity? Could one improve at another's\n  expense?\n- Which social foundations does the work touch: wages, representation, market\n  concentration, safe water? What happens to the people working in the chain?\n- Does a global reference pattern fit local food cultures and needs, including\n  young children and women of reproductive age?\n\n**Contested points:**\n\n- **Affordability.** Hirvonen et al. estimated that the 2019 diet's cost exceeded\n  household income for at least 1.58 billion people, at 2011 prices\n  ([10.1016/S2214-109X(19)30447-4](https://doi.org/10.1016/S2214-109X(19)30447-4)).\n  The 2025 summary reports 2.8 billion people below a different, cost-of-living\n  threshold in 2022. These are different measures; don't combine them.\n- **Micronutrients.** Beal, Ortenzi and Fanzo estimated shortfalls in the 2019 diet\n  ([10.1016/S2542-5196(23)00006-2](https://doi.org/10.1016/S2542-5196(23)00006-2)).\n  The 2025 diet adds safeguards for young children and women of reproductive age;\n  whether these answer the critique was not checked.\n- **Ongoing debate.** In February 2026 *The Lancet* published several letters raising\n  issues with the 2025 Commission, and a reply from its authors. Their content was\n  not read.\n\n**Limits:** the Commission's headline figures, such as about 15 million avoidable\ndeaths a year, are modelled estimates, not observed results of any project. A project\nthat matches the reference diet or food-group ranges hasn't shown health or\nenvironmental impact. This collection gives no method for assigning a project's share\nof the boundaries or foundation thresholds, so don't invent quotas. Food systems still\nhave no case in this collection.\n\n**Rights:** no text, tables, figures or graphics from the report or summary are\nimported; only original questions and short attributed facts. The summary report's\nreuse terms were not checked.\n\n## Applying a lens is an authored interpretation\n\nCase and pattern links to L001–L003 revision 1 point to questions, not source-author\nendorsement or empirical validation. Record which question matters locally and\nwhat, if anything, it changes. Framework alignment does not establish impact,\neligibility for funding or permission to share private material.\n",
+      "contentSha256": "700f18fd4fe10ffec81ac514f22a67973e2fb4efd1a010986a023132eec012da",
+      "coLocatedIds": [
+        "L001",
+        "L002",
+        "L003"
+      ],
+      "available": true
+    },
+    {
+      "id": "L002",
+      "kind": "lens",
+      "title": "Planetary Boundaries",
+      "recordRevision": 1,
+      "documentPath": "references/library/lenses.md",
+      "contentScope": "shared_document",
+      "anchor": "l002--planetary-boundaries",
+      "discoveryText": "Examine relevant environmental dependencies, interacting pressures and possible burden shifting rather than treating a single local output as evidence of overall ecological sustainability. This collection provides no method for assigning local or personal shares of global boundaries.",
+      "discoverySource": "references/library/lenses.md#l002--planetary-boundaries",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/lenses.md#l002--planetary-boundaries",
+      "contentMarkdown": "# Framework lenses for the seed collection\n\n**Record revisions: 1, prepared 2026-11-08.** These are optional original ItF\nquestions informed by the cited frameworks, not official worksheets, comprehensive\nassessments or evidence that a case implements a framework. They do not change\nthe skill's systems/complexity method or introduce Cynefin instructions.\n\nThe [existing framework reference](../frameworks.md) carries fuller source,\nedition, scale and rights limits. Keep a project's own local framework where\nappropriate; no library case or pattern requires adopting either lens below.\n\n## L001 — Doughnut Economics\n\n**Source:** DEAL [Principles & Guidelines](https://doughnuteconomics.org/principles-and-guidelines),\nread 2026-11-08; edition context for the Doughnut itself remains in the dated\n[framework notes](../frameworks.md#candidate-doughnut-economics). The principles\npage is not an immutable edition of every diagram or underlying dataset.\n\n**Purpose:** consider social needs and ecological limits together, including\ndistribution, participation, power, care and whether growth serves the work.\nRetain both social foundation and ecological ceiling, rather than using only\nthe convenient half for a particular case.\n\nOriginal questions that can be applied selectively:\n\n- Whose needs are being served, who defines them and whose view is missing?\n- Who can access the contribution, who bears the costs and who can influence it?\n- What material, energy or ecological effects might extend beyond the immediate\n  benefit? Which have actually been examined and which remain unknown?\n- Does expanding the intervention improve these conditions, or should it change,\n  remain small, be maintained or spread through others?\n\n**Limits:** these questions do not establish a complete Doughnut assessment,\nlocal agreement, ecological safety or an outcome. A positive social finding\ndoes not prove ecological performance, and the absence of ecological evidence\nin a case does not prove either harm or harmlessness. Differences in values\nand accounts must not be replaced by an agent's synthetic consensus.\n\n**Rights:** DEAL tools generally use CC BY-SA 4.0 with stated scope and exceptions;\nstories, external sources and branding have distinct terms. No tools, diagrams,\nstories or assets are imported here. Actual adaptations require their applicable\nattribution/share-alike treatment, not relabelling as MIT. DEAL asks users not\nto generate Doughnut diagrams with AI.\n\n## L002 — Planetary Boundaries\n\n**Source:** Stockholm Resilience Centre's\n[Planetary Boundaries overview](https://www.stockholmresilience.org/research/planetary-boundaries.html),\nas documented in the existing [reference checked 2026-11-05](../frameworks.md#candidate-planetary-boundaries).\nThis record reuses those dated notes; it is not a fresh scientific-literature,\ndataset or displayed-graphic check.\n\n**Purpose:** examine relevant environmental dependencies, interacting pressures\nand possible burden shifting rather than treating a single local output as\nevidence of overall ecological sustainability.\n\nOriginal questions that can be applied selectively:\n\n- Which environmental pressures could plausibly change through this activity,\n  by what mechanism and compared with which alternative?\n- Could reducing one pressure increase another, elsewhere or later?\n- What system boundary, scale, period and evidence would support the specific\n  environmental claim? What cannot be inferred from the available record?\n\n**Limits:** this collection provides no method for assigning local or personal\nshares of global boundaries. Do not invent quotas, use a domain label as proof\nof ecological benefit, or treat one observed outcome as compliance with all\nboundaries. An unmeasured environmental effect remains unassessed.\n\n**Rights:** the existing notes report asset-specific CC BY-NC-ND 3.0 terms for\nthe overview's displayed 2026 graphics, not every source or dataset. None are\nimported, redrawn, translated or adapted here.\n\n## L003 — EAT-Lancet Planetary Health Diet\n\n**Source:** the 2025 EAT-Lancet Commission, \"The EAT–Lancet Commission on healthy,\nsustainable, and just food systems\", *The Lancet*, October 2025\n([10.1016/S0140-6736(25)01201-2](https://doi.org/10.1016/S0140-6736(25)01201-2)),\nas presented in EAT's [2025 Summary Report](https://eatforum.org/eat-lancet/summary-report/)\n(English PDF created 2026-04-29), read 2026-11-11. The full Lancet paper was not read.\nIt updates the 2019 Commission, \"Food in the Anthropocene\"\n([10.1016/S0140-6736(18)31788-4](https://doi.org/10.1016/S0140-6736(18)31788-4)).\n\n**Purpose:** for work that touches food, whether growing, processing, selling,\ncooking or giving it, consider health, environmental limits and fairness together.\nThe Commission has three parts: a reference diet (a flexible pattern of food-group\nranges, at about 2,400 kcal a day for adults), food's share of the nine planetary\nboundaries, and nine social foundations. The foundations are affordable healthy\ndiets, healthy food environments, non-toxic environments, a safe climate, living\nwages, meaningful representation, civil and political freedoms, freedom from\ncorporate control, and non-discrimination.\n\nOriginal questions that can be applied selectively:\n\n- Does the work change what people eat, or what's available and affordable to them?\n  Compared with what?\n- Can the people it serves afford a healthy diet, and who bears the cost of change?\n- Which food-related environmental pressures could change, such as land, water,\n  nitrogen, phosphorus, climate or biodiversity? Could one improve at another's\n  expense?\n- Which social foundations does the work touch: wages, representation, market\n  concentration, safe water? What happens to the people working in the chain?\n- Does a global reference pattern fit local food cultures and needs, including\n  young children and women of reproductive age?\n\n**Contested points:**\n\n- **Affordability.** Hirvonen et al. estimated that the 2019 diet's cost exceeded\n  household income for at least 1.58 billion people, at 2011 prices\n  ([10.1016/S2214-109X(19)30447-4](https://doi.org/10.1016/S2214-109X(19)30447-4)).\n  The 2025 summary reports 2.8 billion people below a different, cost-of-living\n  threshold in 2022. These are different measures; don't combine them.\n- **Micronutrients.** Beal, Ortenzi and Fanzo estimated shortfalls in the 2019 diet\n  ([10.1016/S2542-5196(23)00006-2](https://doi.org/10.1016/S2542-5196(23)00006-2)).\n  The 2025 diet adds safeguards for young children and women of reproductive age;\n  whether these answer the critique was not checked.\n- **Ongoing debate.** In February 2026 *The Lancet* published several letters raising\n  issues with the 2025 Commission, and a reply from its authors. Their content was\n  not read.\n\n**Limits:** the Commission's headline figures, such as about 15 million avoidable\ndeaths a year, are modelled estimates, not observed results of any project. A project\nthat matches the reference diet or food-group ranges hasn't shown health or\nenvironmental impact. This collection gives no method for assigning a project's share\nof the boundaries or foundation thresholds, so don't invent quotas. Food systems still\nhave no case in this collection.\n\n**Rights:** no text, tables, figures or graphics from the report or summary are\nimported; only original questions and short attributed facts. The summary report's\nreuse terms were not checked.\n\n## Applying a lens is an authored interpretation\n\nCase and pattern links to L001–L003 revision 1 point to questions, not source-author\nendorsement or empirical validation. Record which question matters locally and\nwhat, if anything, it changes. Framework alignment does not establish impact,\neligibility for funding or permission to share private material.\n",
+      "contentSha256": "700f18fd4fe10ffec81ac514f22a67973e2fb4efd1a010986a023132eec012da",
+      "coLocatedIds": [
+        "L001",
+        "L002",
+        "L003"
+      ],
+      "available": true
+    },
+    {
+      "id": "L003",
+      "kind": "lens",
+      "title": "EAT-Lancet Planetary Health Diet",
+      "recordRevision": 1,
+      "documentPath": "references/library/lenses.md",
+      "contentScope": "shared_document",
+      "anchor": "l003--eat-lancet-planetary-health-diet",
+      "discoveryText": "For food-related work, consider health, environmental limits and fairness together, using the 2025 EAT-Lancet Commission's reference diet, food's share of the planetary boundaries and nine social foundations. Records affordability and micronutrient critiques. A lens, not a food-system case; its headline figures are modelled estimates.",
+      "discoverySource": "references/library/lenses.md#l003--eat-lancet-planetary-health-diet",
+      "documentUrl": "https://github.com/zhiganov/impact-to-funding/blob/73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f/references/library/lenses.md#l003--eat-lancet-planetary-health-diet",
+      "contentMarkdown": "# Framework lenses for the seed collection\n\n**Record revisions: 1, prepared 2026-11-08.** These are optional original ItF\nquestions informed by the cited frameworks, not official worksheets, comprehensive\nassessments or evidence that a case implements a framework. They do not change\nthe skill's systems/complexity method or introduce Cynefin instructions.\n\nThe [existing framework reference](../frameworks.md) carries fuller source,\nedition, scale and rights limits. Keep a project's own local framework where\nappropriate; no library case or pattern requires adopting either lens below.\n\n## L001 — Doughnut Economics\n\n**Source:** DEAL [Principles & Guidelines](https://doughnuteconomics.org/principles-and-guidelines),\nread 2026-11-08; edition context for the Doughnut itself remains in the dated\n[framework notes](../frameworks.md#candidate-doughnut-economics). The principles\npage is not an immutable edition of every diagram or underlying dataset.\n\n**Purpose:** consider social needs and ecological limits together, including\ndistribution, participation, power, care and whether growth serves the work.\nRetain both social foundation and ecological ceiling, rather than using only\nthe convenient half for a particular case.\n\nOriginal questions that can be applied selectively:\n\n- Whose needs are being served, who defines them and whose view is missing?\n- Who can access the contribution, who bears the costs and who can influence it?\n- What material, energy or ecological effects might extend beyond the immediate\n  benefit? Which have actually been examined and which remain unknown?\n- Does expanding the intervention improve these conditions, or should it change,\n  remain small, be maintained or spread through others?\n\n**Limits:** these questions do not establish a complete Doughnut assessment,\nlocal agreement, ecological safety or an outcome. A positive social finding\ndoes not prove ecological performance, and the absence of ecological evidence\nin a case does not prove either harm or harmlessness. Differences in values\nand accounts must not be replaced by an agent's synthetic consensus.\n\n**Rights:** DEAL tools generally use CC BY-SA 4.0 with stated scope and exceptions;\nstories, external sources and branding have distinct terms. No tools, diagrams,\nstories or assets are imported here. Actual adaptations require their applicable\nattribution/share-alike treatment, not relabelling as MIT. DEAL asks users not\nto generate Doughnut diagrams with AI.\n\n## L002 — Planetary Boundaries\n\n**Source:** Stockholm Resilience Centre's\n[Planetary Boundaries overview](https://www.stockholmresilience.org/research/planetary-boundaries.html),\nas documented in the existing [reference checked 2026-11-05](../frameworks.md#candidate-planetary-boundaries).\nThis record reuses those dated notes; it is not a fresh scientific-literature,\ndataset or displayed-graphic check.\n\n**Purpose:** examine relevant environmental dependencies, interacting pressures\nand possible burden shifting rather than treating a single local output as\nevidence of overall ecological sustainability.\n\nOriginal questions that can be applied selectively:\n\n- Which environmental pressures could plausibly change through this activity,\n  by what mechanism and compared with which alternative?\n- Could reducing one pressure increase another, elsewhere or later?\n- What system boundary, scale, period and evidence would support the specific\n  environmental claim? What cannot be inferred from the available record?\n\n**Limits:** this collection provides no method for assigning local or personal\nshares of global boundaries. Do not invent quotas, use a domain label as proof\nof ecological benefit, or treat one observed outcome as compliance with all\nboundaries. An unmeasured environmental effect remains unassessed.\n\n**Rights:** the existing notes report asset-specific CC BY-NC-ND 3.0 terms for\nthe overview's displayed 2026 graphics, not every source or dataset. None are\nimported, redrawn, translated or adapted here.\n\n## L003 — EAT-Lancet Planetary Health Diet\n\n**Source:** the 2025 EAT-Lancet Commission, \"The EAT–Lancet Commission on healthy,\nsustainable, and just food systems\", *The Lancet*, October 2025\n([10.1016/S0140-6736(25)01201-2](https://doi.org/10.1016/S0140-6736(25)01201-2)),\nas presented in EAT's [2025 Summary Report](https://eatforum.org/eat-lancet/summary-report/)\n(English PDF created 2026-04-29), read 2026-11-11. The full Lancet paper was not read.\nIt updates the 2019 Commission, \"Food in the Anthropocene\"\n([10.1016/S0140-6736(18)31788-4](https://doi.org/10.1016/S0140-6736(18)31788-4)).\n\n**Purpose:** for work that touches food, whether growing, processing, selling,\ncooking or giving it, consider health, environmental limits and fairness together.\nThe Commission has three parts: a reference diet (a flexible pattern of food-group\nranges, at about 2,400 kcal a day for adults), food's share of the nine planetary\nboundaries, and nine social foundations. The foundations are affordable healthy\ndiets, healthy food environments, non-toxic environments, a safe climate, living\nwages, meaningful representation, civil and political freedoms, freedom from\ncorporate control, and non-discrimination.\n\nOriginal questions that can be applied selectively:\n\n- Does the work change what people eat, or what's available and affordable to them?\n  Compared with what?\n- Can the people it serves afford a healthy diet, and who bears the cost of change?\n- Which food-related environmental pressures could change, such as land, water,\n  nitrogen, phosphorus, climate or biodiversity? Could one improve at another's\n  expense?\n- Which social foundations does the work touch: wages, representation, market\n  concentration, safe water? What happens to the people working in the chain?\n- Does a global reference pattern fit local food cultures and needs, including\n  young children and women of reproductive age?\n\n**Contested points:**\n\n- **Affordability.** Hirvonen et al. estimated that the 2019 diet's cost exceeded\n  household income for at least 1.58 billion people, at 2011 prices\n  ([10.1016/S2214-109X(19)30447-4](https://doi.org/10.1016/S2214-109X(19)30447-4)).\n  The 2025 summary reports 2.8 billion people below a different, cost-of-living\n  threshold in 2022. These are different measures; don't combine them.\n- **Micronutrients.** Beal, Ortenzi and Fanzo estimated shortfalls in the 2019 diet\n  ([10.1016/S2542-5196(23)00006-2](https://doi.org/10.1016/S2542-5196(23)00006-2)).\n  The 2025 diet adds safeguards for young children and women of reproductive age;\n  whether these answer the critique was not checked.\n- **Ongoing debate.** In February 2026 *The Lancet* published several letters raising\n  issues with the 2025 Commission, and a reply from its authors. Their content was\n  not read.\n\n**Limits:** the Commission's headline figures, such as about 15 million avoidable\ndeaths a year, are modelled estimates, not observed results of any project. A project\nthat matches the reference diet or food-group ranges hasn't shown health or\nenvironmental impact. This collection gives no method for assigning a project's share\nof the boundaries or foundation thresholds, so don't invent quotas. Food systems still\nhave no case in this collection.\n\n**Rights:** no text, tables, figures or graphics from the report or summary are\nimported; only original questions and short attributed facts. The summary report's\nreuse terms were not checked.\n\n## Applying a lens is an authored interpretation\n\nCase and pattern links to L001–L003 revision 1 point to questions, not source-author\nendorsement or empirical validation. Record which question matters locally and\nwhat, if anything, it changes. Framework alignment does not establish impact,\neligibility for funding or permission to share private material.\n",
+      "contentSha256": "700f18fd4fe10ffec81ac514f22a67973e2fb4efd1a010986a023132eec012da",
+      "coLocatedIds": [
+        "L001",
+        "L002",
+        "L003"
+      ],
+      "available": true
+    }
+  ],
+  "snapshotId": "sha256:116c35e9f0c351fd91c87e860c9d216ef360c3bedc5f7e141beac6d9635ee5f3",
+  "practiceSnapshot": {
+    "format": "itf.practice.snapshot/1",
+    "sourceRevision": "73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f",
+    "mappingRevision": "tangle-exercises/1",
+    "sourceCommit": "57f264f607231ad1f2f50773bb21899962d2577c",
+    "publishedOn": "2026-09-07",
+    "inspectedOn": "2026-12-01",
+    "patternCommit": "a75d6967676ff759b3692fec0c00cec7efba9e9d",
+    "records": [
+      {
+        "id": "practice:tangle:transposing-theory",
+        "recordRevision": 1,
+        "title": "Transposing theory: move up to a pattern and back down",
+        "purpose": "Test a structural analogy rather than importing a solution because two situations sound alike.",
+        "blob": "cea28d4454e6a1607cacea6af43d18dec08fb51b",
+        "scope": "A basic abstraction-and-return rehearsal for the framework's transposing-theory row. Its resource list also cites Yi Lin's systemic yoyo; this exercise does not teach or validate that distinct formal model. The terminology and intended depth should be checked with your tutor.",
+        "rationale": "P003 draws on abstracting a structural correspondence, naming where it breaks and returning to the situation with a testable question.",
+        "available": true,
+        "tasksMarkdown": "# Transposing theory: move up to a pattern and back down\n\nTest a structural analogy rather than importing a solution because two situations sound alike.\n\nFoundations | about 30 minutes | free\n\nFramework link: Transposing Theory (YoYo model). Apprenticeship practice links: [K1](https://transduction.systems/systems-thinking/practice/coverage/index.html#K1), [K2](https://transduction.systems/systems-thinking/practice/coverage/index.html#K2), [S1](https://transduction.systems/systems-thinking/practice/coverage/index.html#S1), [S2](https://transduction.systems/systems-thinking/practice/coverage/index.html#S2), [S4](https://transduction.systems/systems-thinking/practice/coverage/index.html#S4), [S9](https://transduction.systems/systems-thinking/practice/coverage/index.html#S9).\n\nAlpha version. The original teaching material has not had independent specialist pedagogical review. These exercises support technical learning; they do not establish professional competence or accreditation.\n\n## What this exercise can and cannot establish\n\nA basic abstraction-and-return rehearsal for the framework's transposing-theory row. Its resource list also cites Yi Lin's systemic yoyo; this exercise does not teach or validate that distinct formal model. The terminology and intended depth should be checked with your tutor.\n\nThis is original learning material, not a reproduced official course. Mechanical checks have determinate answers within the stated case. Worked comparisons for open judgements show defensible reasoning, not the only possible model. Specialist pedagogical review is not recorded.\n\n## The case\n\nFictional case A: a warehouse orders replacement stock from last month's sales. Delivery takes four weeks. When shelves empty, several managers independently raise urgent orders. Stock later arrives together and exceeds storage capacity. Fictional case B: a council trains additional caseworkers using last quarter's backlog. Training takes six months. Several services independently commission the same small pool of trainers. Trainees arrive after demand has changed. Casework, unlike boxes, also varies in urgency, consent, relationship and complexity.\n\n## Work through it\n\nUse paper, your own drawing tool or the notes below. Attempt each step before opening its comparison. Describe a diagram in words when that is more accessible.\n\n### 1. Write the common structural pattern without using warehouse or council nouns.\n\nProduce: A four-part abstract model.\n\n### 2. Map the abstract elements into case B.\n\nProduce: A correspondence table with at least one non-correspondence.\n\n### 3. Derive a modest intervention and a falsification test.\n\nProduce: One intervention hypothesis with a measurable challenge.\n\n## Check the basic distinctions\n\nThese checks test the supplied case, not your overall competence. Open answers and model variants still need your judgement.\n\n### 1. Which is the transferable part of the example?\n\n- A warehouse's staffing ratio\n- The delayed signal, replenishment pipeline and duplicated decisions\n- The claim that people are stock\n\n### 2. What should happen when case mix invalidates interchangeability?\n\n- Discard the evidence to protect the analogy\n- Revise the abstraction or stop using it\n- Assume the model applies because it is systemic\n\n## Repair a defective model or claim\n\n> 'Hospitals are factories, so the warehouse rule should be applied unchanged to patients.'\n\n## Try a changed case before looking\n\nApply the same pattern to recruiting volunteer interpreters. Name one correspondence and one reason a numerical inventory rule might fail.\n\n## Review the process, not just the score\n\n- The abstract pattern contains relationships, not just similar vocabulary.\n- Correspondences and non-correspondences are both recorded.\n- A practical prediction could be challenged by evidence.\n- The learner returns to and revises the original situation.\n\nA different model can be defensible when its purpose, assumptions and reasoning are explicit. A contradiction, incorrect unit, invented fact or unacknowledged change of purpose needs repair. Keep both your first attempt and revision.\n\nWhat changed in your understanding?\n\nWhat would you need to test with people in a real situation?\n\nI have compared my attempt and recorded a revision. This is my own review, not accreditation.\n\n## External resources and their limits\n\nThe complete original case above is free. Links below distinguish exercises from explanations, recordings, software and paid study. Reading a page or drawing in a tool is not itself a model check.\n\n[Resource notes in the pinned source](https://github.com/antlerboy/the-necessary-tangle/blob/57f264f607231ad1f2f50773bb21899962d2577c/docs/systems-thinking/practice/transposing-theory/index.html#sources).\n\n## Attribution\n\nOriginal practice material for The Necessary Tangle. Curated by [Benjamin P Taylor](https://antlerboy.com/). Published 7 September 2026.\n\nOriginal text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Linked resources retain their own terms. This pack is not endorsed by SCiO, the Open University or other source providers, and is not an accreditation decision.\n\n[Original page](https://transduction.systems/systems-thinking/practice/transposing-theory/) · [Pinned source](https://github.com/antlerboy/the-necessary-tangle/blob/57f264f607231ad1f2f50773bb21899962d2577c/docs/systems-thinking/practice/transposing-theory/index.html).\n\nImpact to Funding converted the HTML to Markdown and separated tasks from answers. Record attempts separately. The conversion omits browser controls and links out to the external resource listings. The converted text is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).\n",
+        "tasksSha256": "64d3cc95dfd95163bcce8582886da726c60daf6b7805fbf3e1e43f87aa69908e",
+        "answersMarkdown": "# Transposing theory: move up to a pattern and back down — worked answers\n\n## Work through it\n\n### Compare your work for step 1\n\nA demand signal is delayed; a replenishment decision is made from it; the replenishment takes time; independent decision-makers may duplicate orders while the pipeline is invisible. The resulting overshoot is a hypothesis generated by that structure. 'Both organisations need better leadership' is too unspecific to transpose or test.\n\n### Compare your work for step 2\n\nStock corresponds only partially to available trained capacity; orders correspond to training commissions; delivery lead time to training delay; hidden pipeline to trainees already commissioned. People are not interchangeable inventory. Capabilities, supervision, retention, consent and case mix alter the comparison. State where the analogy stops.\n\n### Compare your work for step 3\n\nMake current training commitments and expected completion dates visible across services before commissioning more. Predict fewer duplicated commissions without reducing necessary capability. Compare unique requirements, commissions and later staffing gaps. If duplication persists because services require incompatible skills, the shared-inventory model needs revision rather than stronger enforcement.\n\n## Check the basic distinctions\n\n### Answer and reasoning 1\n\nThe delayed signal, replenishment pipeline and duplicated decisions\n\nThe proposed correspondence concerns relationships and delays. Neither an arbitrary parameter nor a literal identity between people and inventory follows.\n\n### Answer and reasoning 2\n\nRevise the abstraction or stop using it\n\nA theory is useful through an explicit fit with the situation. A failed correspondence is information about its limit.\n\n## Repair a defective model or claim\n\n### Compare your repair\n\nName the limited structural correspondence, then examine consent, urgency, variable needs, clinical judgement and care relationships. Transfer a question or tested mechanism, not a whole identity or managerial prescription.\n\n## Try a changed case before looking\n\n### Compare the changed case\n\nA recruitment-to-availability delay is a correspondence. Language combinations, availability, confidentiality and matching requirements make volunteer capacity heterogeneous. A single total may hide a shortage in one language alongside unused capacity in another.\n\n## Attribution\n\nOriginal practice material for The Necessary Tangle. Curated by [Benjamin P Taylor](https://antlerboy.com/). Published 7 September 2026.\n\nOriginal text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Linked resources retain their own terms. This pack is not endorsed by SCiO, the Open University or other source providers, and is not an accreditation decision.\n\n[Original page](https://transduction.systems/systems-thinking/practice/transposing-theory/) · [Pinned source](https://github.com/antlerboy/the-necessary-tangle/blob/57f264f607231ad1f2f50773bb21899962d2577c/docs/systems-thinking/practice/transposing-theory/index.html).\n\nImpact to Funding converted the HTML to Markdown and separated tasks from answers. Record attempts separately. The conversion omits browser controls and links out to the external resource listings. The converted text is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).\n",
+        "answersSha256": "0f1cdd10b0cd233265012a4cd4b71a6e7381e9a9122c0e27ba17f4bb0b65fd6b"
+      },
+      {
+        "id": "practice:tangle:participative-inquiry",
+        "recordRevision": 1,
+        "title": "Participative inquiry: test who your evidence leaves out",
+        "purpose": "Build an engagement and evidence plan that does not confuse influence with the right to be heard.",
+        "blob": "87ad3cbe61c8847b4aff92742da45c463222f38d",
+        "scope": "A basic inquiry-design rehearsal. An invented engagement plan is not evidence of actual facilitation, safe participation or sustained relationships.",
+        "rationale": "P003 draws on auditing who was counted, distinguishing influence from affectedness and inviting accounts without assuming agreement.",
+        "available": true,
+        "tasksMarkdown": "# Participative inquiry: test who your evidence leaves out\n\nBuild an engagement and evidence plan that does not confuse influence with the right to be heard.\n\nSystemic intervention | about 40 minutes | free\n\nFramework link: Stakeholder analysis; Influence mapping; Interview technique; Listening & multiple perspectives; Large group engagement processes. Apprenticeship practice links: [K3](https://transduction.systems/systems-thinking/practice/coverage/index.html#K3), [K4](https://transduction.systems/systems-thinking/practice/coverage/index.html#K4), [S5](https://transduction.systems/systems-thinking/practice/coverage/index.html#S5), [S6](https://transduction.systems/systems-thinking/practice/coverage/index.html#S6), [S10](https://transduction.systems/systems-thinking/practice/coverage/index.html#S10), [B2](https://transduction.systems/systems-thinking/practice/coverage/index.html#B2), [B4](https://transduction.systems/systems-thinking/practice/coverage/index.html#B4), [B8](https://transduction.systems/systems-thinking/practice/coverage/index.html#B8), [B9](https://transduction.systems/systems-thinking/practice/coverage/index.html#B9).\n\nAlpha version. The original teaching material has not had independent specialist pedagogical review. These exercises support technical learning; they do not establish professional competence or accreditation.\n\n## What this exercise can and cannot establish\n\nA basic inquiry-design rehearsal. An invented engagement plan is not evidence of actual facilitation, safe participation or sustained relationships.\n\nThis is original learning material, not a reproduced official course. Mechanical checks have determinate answers within the stated case. Worked comparisons for open judgements show defensible reasoning, not the only possible model. Specialist pedagogical review is not recorded.\n\n## The case\n\nFictional case: a transport partnership surveys people through its smartphone ticketing app. Managers report that 92% of respondents are satisfied. The response count and invitation count are not given. Drivers say some passengers pay cash and need help. A disability group cannot attend the partnership's daytime meetings. The operator controls timetables, the council controls a subsidy, and passengers have informal influence but no direct timetable authority.\n\n## Work through it\n\nUse paper, your own drawing tool or the notes below. Attempt each step before opening its comparison. Describe a diagram in words when that is more accessible.\n\n### 1. Map interest, influence, control and affectedness separately.\n\nProduce: A four-column actor table.\n\n### 2. Audit the 92% statement.\n\nProduce: Three missing facts and one excluded group.\n\n### 3. Design a proportionate mixed inquiry.\n\nProduce: Two evidence routes and an accessible participation option.\n\n### 4. Plan a group comparison without forced consensus.\n\nProduce: An opening question, a participation safeguard and a record format.\n\n## Check the basic distinctions\n\nThese checks test the supplied case, not your overall competence. Open answers and model variants still need your judgement.\n\n### 1. Can 92% app-user satisfaction establish satisfaction among all potential passengers?\n\n- Yes\n- No: the sampling boundary excludes some relevant people\n- Only if the chart is clear\n\n### 2. Which interview opening best avoids importing a diagnosis?\n\n- Why do you resist digital ticketing?\n- Tell me about the last journey you tried to make\n- Do you agree the app is convenient?\n\n## Repair a defective model or claim\n\n> Only high-power stakeholders are invited because low-power passengers cannot affect delivery.\n\n## Try a changed case before looking\n\nThe disability group declines the proposed workshop. What should not be inferred, and what is a better next move?\n\n## Review the process, not just the score\n\n- Influence and affectedness are not conflated.\n- Sampling limits are explicit.\n- Questions seek accounts before explanations.\n- Participation has a practical route to affect the inquiry.\n\nA different model can be defensible when its purpose, assumptions and reasoning are explicit. A contradiction, incorrect unit, invented fact or unacknowledged change of purpose needs repair. Keep both your first attempt and revision.\n\nWhat changed in your understanding?\n\nWhat would you need to test with people in a real situation?\n\nI have compared my attempt and recorded a revision. This is my own review, not accreditation.\n\n## External resources and their limits\n\nThe complete original case above is free. Links below distinguish exercises from explanations, recordings, software and paid study. Reading a page or drawing in a tool is not itself a model check.\n\n[Resource notes in the pinned source](https://github.com/antlerboy/the-necessary-tangle/blob/57f264f607231ad1f2f50773bb21899962d2577c/docs/systems-thinking/practice/participative-inquiry/index.html#sources).\n\n## Attribution\n\nOriginal practice material for The Necessary Tangle. Curated by [Benjamin P Taylor](https://antlerboy.com/). Published 7 September 2026.\n\nOriginal text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Linked resources retain their own terms. This pack is not endorsed by SCiO, the Open University or other source providers, and is not an accreditation decision.\n\n[Original page](https://transduction.systems/systems-thinking/practice/participative-inquiry/) · [Pinned source](https://github.com/antlerboy/the-necessary-tangle/blob/57f264f607231ad1f2f50773bb21899962d2577c/docs/systems-thinking/practice/participative-inquiry/index.html).\n\nImpact to Funding converted the HTML to Markdown and separated tasks from answers. Record attempts separately. The conversion omits browser controls and links out to the external resource listings. The converted text is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).\n",
+        "tasksSha256": "9b8144a4962bb869be9d0e14b1e142cc0ba5a26078b1eb6897ba604ff28d5be1",
+        "answersMarkdown": "# Participative inquiry: test who your evidence leaves out — worked answers\n\n## Work through it\n\n### Compare your work for step 1\n\nThe operator controls timetable decisions; the council controls subsidy; drivers hold operational knowledge; passengers experience the service; the disability group can supply perspectives absent from the meetings. Low formal power does not mean low relevance. Distinguish resource control from expertise and affectedness.\n\n### Compare your work for step 2\n\nAsk how many were invited, how many responded, what question was asked, when, and whether repeat responses were possible. People without the app are outside the sampling frame. The percentage may describe respondents accurately while saying little about all passengers or people unable to travel.\n\n### Compare your work for step 3\n\nObserve a small range of journeys and interview cash and app users with consent. Hold supported conversations at accessible times or through an independent group. Retain anonymous reporting where useful. Ask an open question such as 'Tell me about the last journey you tried to make', then check interpretation with the speaker.\n\n### Compare your work for step 4\n\nAsk 'What makes a journey usable, and for whom does the current arrangement fail?' Give participants different ways to contribute and separate operator authority from facilitation. Record agreements, differences, missing evidence and commitments. A World Cafe or other format is a means, not proof that all relevant voices are present.\n\n## Check the basic distinctions\n\n### Answer and reasoning 1\n\nNo: the sampling boundary excludes some relevant people\n\nThe frame, response process and question matter. An accurate percentage within one group does not automatically generalise.\n\n### Answer and reasoning 2\n\nTell me about the last journey you tried to make\n\nIt invites an account before assigning a motive or preferred judgement.\n\n## Repair a defective model or claim\n\n### Compare your repair\n\nSeparate ability to block a decision from entitlement to contribute evidence and challenge its effects. Design routes for affected people to influence the inquiry and explain what authority remains elsewhere.\n\n## Try a changed case before looking\n\n### Compare the changed case\n\nDo not infer indifference or consent. Ask whether timing, trust, access, burden or previous experience is the issue, and offer a less burdensome route through their preferred representative or format.\n\n## Attribution\n\nOriginal practice material for The Necessary Tangle. Curated by [Benjamin P Taylor](https://antlerboy.com/). Published 7 September 2026.\n\nOriginal text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Linked resources retain their own terms. This pack is not endorsed by SCiO, the Open University or other source providers, and is not an accreditation decision.\n\n[Original page](https://transduction.systems/systems-thinking/practice/participative-inquiry/) · [Pinned source](https://github.com/antlerboy/the-necessary-tangle/blob/57f264f607231ad1f2f50773bb21899962d2577c/docs/systems-thinking/practice/participative-inquiry/index.html).\n\nImpact to Funding converted the HTML to Markdown and separated tasks from answers. Record attempts separately. The conversion omits browser controls and links out to the external resource listings. The converted text is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).\n",
+        "answersSha256": "f69d14a2b05249c1660a79934bcb272afa3fa61aa97a27ddd111f418a60f2008"
+      },
+      {
+        "id": "practice:tangle:evaluation-and-reflexivity",
+        "recordRevision": 1,
+        "title": "Evaluation and reflexivity: test the claim you are tempted to make",
+        "purpose": "Distinguish a measured change from a causal claim and use evaluation to revise both intervention and framing.",
+        "blob": "fa4a4183b52128643be8b6beb2455cf4b0231195",
+        "scope": "A basic mixed-evidence evaluation rehearsal. It is not a complete impact evaluation, statistical inference course or assessment of real practitioner behaviour.",
+        "rationale": "P003 draws on separating reported change from cause, retaining negative accounts and examining the evaluator’s influence.",
+        "available": true,
+        "tasksMarkdown": "# Evaluation and reflexivity: test the claim you are tempted to make\n\nDistinguish a measured change from a causal claim and use evaluation to revise both intervention and framing.\n\nSystemic intervention | about 40 minutes | free\n\nFramework link: Action research; Scientific Theory & Evidence; Learning design & learning conversations. Apprenticeship practice links: [K5](https://transduction.systems/systems-thinking/practice/coverage/index.html#K5), [K3](https://transduction.systems/systems-thinking/practice/coverage/index.html#K3), [S6](https://transduction.systems/systems-thinking/practice/coverage/index.html#S6), [S9](https://transduction.systems/systems-thinking/practice/coverage/index.html#S9), [S11](https://transduction.systems/systems-thinking/practice/coverage/index.html#S11), [B1](https://transduction.systems/systems-thinking/practice/coverage/index.html#B1), [B3](https://transduction.systems/systems-thinking/practice/coverage/index.html#B3), [B5](https://transduction.systems/systems-thinking/practice/coverage/index.html#B5).\n\nAlpha version. The original teaching material has not had independent specialist pedagogical review. These exercises support technical learning; they do not establish professional competence or accreditation.\n\n## What this exercise can and cannot establish\n\nA basic mixed-evidence evaluation rehearsal. It is not a complete impact evaluation, statistical inference course or assessment of real practitioner behaviour.\n\nThis is original learning material, not a reproduced official course. Mechanical checks have determinate answers within the stated case. Worked comparisons for open judgements show defensible reasoning, not the only possible model. Specialist pedagogical review is not recorded.\n\n## The case\n\nFictional case: after a new triage process, recorded average waiting time falls from 20 to 12 days. During the same period, 30 difficult cases are moved to another team and excluded from the report. Staff report less duplicated work. Three residents describe improved clarity; two describe feeling dismissed. The analyst designed the change and chose the waiting-time measure. There is no comparison group and no information about seasonal demand.\n\n## Work through it\n\nUse paper, your own drawing tool or the notes below. Attempt each step before opening its comparison. Describe a diagram in words when that is more accessible.\n\n### 1. Calculate the reported change, then bound the claim.\n\nProduce: An absolute change, a percentage change and a qualification.\n\n### 2. Build a small evaluation matrix.\n\nProduce: Outcome, process, distribution and unintended-effect evidence.\n\n### 3. Name your own influence on the evaluation.\n\nProduce: A reflexive note and one practical safeguard.\n\n### 4. Decide what can responsibly be reported now.\n\nProduce: A short finding and a next learning action.\n\n## Check the basic distinctions\n\nThese checks test the supplied case, not your overall competence. Open answers and model variants still need your judgement.\n\n### 1. What is the reported percentage reduction from 20 to 12?\n\n- 8%\n- 40%\n- 60%\n\n### 2. Which finding is currently defensible?\n\n- Triage caused a 40% improvement for everyone\n- The recorded average fell, but the causal and population claim remains uncertain\n- Nothing can be learned\n\n### 3. What should happen to the two negative resident accounts?\n\n- Remove them as outliers\n- Investigate and retain them as possible evidence of unintended effects\n- Treat them as proof all results are false\n\n## Repair a defective model or claim\n\n> The evaluator calls the pilot successful because the selected indicator improved, while excluding transferred cases and dissenting accounts.\n\n## Try a changed case before looking\n\nTransferred cases now show waits of 50 days. What does that tell you, and what else is needed?\n\n## Review the process, not just the score\n\n- The arithmetic is correct.\n- Description, causation and generalisation are distinguished.\n- Displaced and negative effects remain in view.\n- The evaluator's role changes the safeguards and inquiry.\n\nA different model can be defensible when its purpose, assumptions and reasoning are explicit. A contradiction, incorrect unit, invented fact or unacknowledged change of purpose needs repair. Keep both your first attempt and revision.\n\nWhat changed in your understanding?\n\nWhat would you need to test with people in a real situation?\n\nI have compared my attempt and recorded a revision. This is my own review, not accreditation.\n\n## External resources and their limits\n\nThe complete original case above is free. Links below distinguish exercises from explanations, recordings, software and paid study. Reading a page or drawing in a tool is not itself a model check.\n\n[Resource notes in the pinned source](https://github.com/antlerboy/the-necessary-tangle/blob/57f264f607231ad1f2f50773bb21899962d2577c/docs/systems-thinking/practice/evaluation-and-reflexivity/index.html#sources).\n\n## Attribution\n\nOriginal practice material for The Necessary Tangle. Curated by [Benjamin P Taylor](https://antlerboy.com/). Published 7 September 2026.\n\nOriginal text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Linked resources retain their own terms. This pack is not endorsed by SCiO, the Open University or other source providers, and is not an accreditation decision.\n\n[Original page](https://transduction.systems/systems-thinking/practice/evaluation-and-reflexivity/) · [Pinned source](https://github.com/antlerboy/the-necessary-tangle/blob/57f264f607231ad1f2f50773bb21899962d2577c/docs/systems-thinking/practice/evaluation-and-reflexivity/index.html).\n\nImpact to Funding converted the HTML to Markdown and separated tasks from answers. Record attempts separately. The conversion omits browser controls and links out to the external resource listings. The converted text is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).\n",
+        "tasksSha256": "0efda854fcaf6fc32c5ef8a438573daf40b2cfd4d55f6beaef4c347a2b6d920d",
+        "answersMarkdown": "# Evaluation and reflexivity: test the claim you are tempted to make — worked answers\n\n## Work through it\n\n### Compare your work for step 1\n\nThe reported average fell by eight days, or 40% relative to 20. That describes the recorded series. It does not establish an eight-day improvement for all people or prove that triage caused it, because case inclusion changed and other influences are unknown.\n\n### Compare your work for step 2\n\nOutcome: time to usable resolution across both teams. Process: duplicate work and triage experience. Distribution: results by relevant case types and access needs. Unintended effects: dismissal, displaced queues and staff burden elsewhere. Combine trace data with participant accounts and report disagreements rather than averaging them away.\n\n### Compare your work for step 3\n\nThe analyst selected both intervention and measure and may favour evidence of improvement. Use an independent challenge or joint review, retain negative cases, document changed definitions and publish the measurement boundary. Reflexivity is not a confession that makes evidence unnecessary.\n\n### Compare your work for step 4\n\n'Recorded waiting fell, and some staff and residents report benefits. Changed case boundaries and mixed resident experience prevent a whole-service causal claim. We will trace the transferred cases and review dismissal accounts before expanding.' This supports action without manufacturing certainty.\n\n## Check the basic distinctions\n\n### Answer and reasoning 1\n\n40%\n\nThe reduction is (20-12)/20 = 0.4. The new value is 60% of the old value; that is not the reduction.\n\n### Answer and reasoning 2\n\nThe recorded average fell, but the causal and population claim remains uncertain\n\nThere is useful evidence, but its boundary and competing explanations limit the conclusion.\n\n### Answer and reasoning 3\n\nInvestigate and retain them as possible evidence of unintended effects\n\nNeither erasure nor automatic generalisation is warranted. The accounts can change the evaluation questions and the intervention.\n\n## Repair a defective model or claim\n\n### Compare your repair\n\nRestore the end-to-end boundary, explain changes in inclusion and consider alternative explanations. Evaluate effects and experience, not only the measure chosen by the designer.\n\n## Try a changed case before looking\n\n### Compare the changed case\n\nIt reveals a potentially serious displaced burden. To calculate a combined mean, obtain counts and comparable definitions for both groups; do not average the two means without weights. Examine whether transfer was appropriate and what happened to residents.\n\n## Attribution\n\nOriginal practice material for The Necessary Tangle. Curated by [Benjamin P Taylor](https://antlerboy.com/). Published 7 September 2026.\n\nOriginal text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Linked resources retain their own terms. This pack is not endorsed by SCiO, the Open University or other source providers, and is not an accreditation decision.\n\n[Original page](https://transduction.systems/systems-thinking/practice/evaluation-and-reflexivity/) · [Pinned source](https://github.com/antlerboy/the-necessary-tangle/blob/57f264f607231ad1f2f50773bb21899962d2577c/docs/systems-thinking/practice/evaluation-and-reflexivity/index.html).\n\nImpact to Funding converted the HTML to Markdown and separated tasks from answers. Record attempts separately. The conversion omits browser controls and links out to the external resource listings. The converted text is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).\n",
+        "answersSha256": "9ff6956e82287209adc0c763c3744934173a377fa66a6676ac76fa751cdba294"
+      }
+    ],
+    "snapshotId": "sha256:166700ce523d80ef74ec6107d37f6ca0743bd5b552d7a6ab988bbe296e87f1c8"
+  },
+  "relationshipSnapshot": {
+    "format": "itf.relationship.snapshot/1",
+    "sourceRevision": "73ba23eae34d43cdb2eb7c6c37c6ba2c2cb4a66f",
+    "librarySnapshotId": "sha256:116c35e9f0c351fd91c87e860c9d216ef360c3bedc5f7e141beac6d9635ee5f3",
+    "mappingRevision": "itf.relationship.mapping/2",
+    "bindings": {
+      "C001": "c9d6c060c18ad4f0bc2b4b0632c943fc8e99f2b055ddc46ff0594555e014bd0d",
+      "C002": "3213a726b9bdcb61274c51d2837757f8a1edb90c99221c6dbf0d9ed967a91cde",
+      "C003": "b960dcc7da7b3daa083713bb9e121fb9302d0f108794d625cd744b42cda26c72",
+      "C004": "270932bf7853e1e25b8e50c931ab4066c1bd8dcf032a03e1130f2d433d06e680",
+      "C005": "9bb707dfbbecaef8357b7846d3dfa5a932f2be7c877a439086e482f2863558fe",
+      "P001": "9d06b316ef37d0623ff6257a97e47a26e9dcb1a5fb5edf5a2b1e69055eeb5958",
+      "P002": "cc963d829099757420fe70071f08423b19e1f7a5373d47cbf6508c35b354acdd",
+      "L001": "700f18fd4fe10ffec81ac514f22a67973e2fb4efd1a010986a023132eec012da",
+      "L002": "700f18fd4fe10ffec81ac514f22a67973e2fb4efd1a010986a023132eec012da"
+    },
+    "relationships": [
+      {
+        "id": "R001",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "C001",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P001",
+          "recordRevision": 1
+        },
+        "relation": "informs",
+        "scope": "Municipal response arrangements behind heat warnings",
+        "rationale": "Ahmedabad's design account connects warning levels with assigned responsibilities, outreach and clinical capacity. It reports that an exercise exposed coordination issues. The account does not isolate a mortality effect from any one component.",
+        "basis": [
+          {
+            "record": {
+              "id": "C001",
+              "recordRevision": 1
+            },
+            "anchor": "context-and-theory-provenance",
+            "sourceRefId": "SR001"
+          },
+          {
+            "record": {
+              "id": "C001",
+              "recordRevision": 1
+            },
+            "anchor": "findings-and-limits",
+            "sourceRefId": "SR002"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R002",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "C002",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P001",
+          "recordRevision": 1
+        },
+        "relation": "informs",
+        "scope": "Relationships and authority behind a citizen feedback channel",
+        "rationale": "The publisher's summary describes the role of existing groups, offline relationships and allies able to change services. It suggests questions about who can respond. The full review and project methods were not inspected.",
+        "basis": [
+          {
+            "record": {
+              "id": "C002",
+              "recordRevision": 1
+            },
+            "anchor": "reported-learning-and-limits",
+            "sourceRefId": "SR005"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R003",
+        "relationshipRevision": 2,
+        "from": {
+          "id": "C003",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P001",
+          "recordRevision": 1
+        },
+        "relation": "informs",
+        "scope": "Making assessment usable in classroom practice",
+        "rationale": "Contrast among tested teaching packages and the process account make protected time and practical support worth examining. Those comparisons do not isolate individual components.",
+        "basis": [
+          {
+            "record": {
+              "id": "C003",
+              "recordRevision": 1
+            },
+            "anchor": "findings-and-limits",
+            "sourceRefId": "SR006"
+          },
+          {
+            "record": {
+              "id": "C003",
+              "recordRevision": 1
+            },
+            "anchor": "findings-and-limits",
+            "sourceRefId": "SR009"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R004",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "C003",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P001",
+          "recordRevision": 1
+        },
+        "relation": "challenges",
+        "scope": "The stronger extrapolation that materials alone never improve learning",
+        "rationale": "The Uttar Pradesh materials-only arm had a small statistically significant maths effect and no significant language effect. This bounds the extrapolation, which P001 already cautions against. It does not refute the narrower question of when response capacity matters.",
+        "basis": [
+          {
+            "record": {
+              "id": "C003",
+              "recordRevision": 1
+            },
+            "anchor": "findings-and-limits",
+            "sourceRefId": "SR006"
+          },
+          {
+            "record": {
+              "id": "P001",
+              "recordRevision": 1
+            },
+            "anchor": "case-basis-and-counterweight"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R005",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "C001",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P002",
+          "recordRevision": 1
+        },
+        "relation": "informs",
+        "scope": "Preparedness, modelled associations and causal protection",
+        "rationale": "The case shows why to distinguish implementation from modelled mortality changes. Warning-category comparisons and the sensitivity analysis constrain causal attribution.",
+        "basis": [
+          {
+            "record": {
+              "id": "C001",
+              "recordRevision": 1
+            },
+            "anchor": "findings-and-limits",
+            "sourceRefId": "SR003"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R006",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "C002",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P002",
+          "recordRevision": 1
+        },
+        "relation": "informs",
+        "scope": "Feedback participation, responsiveness and sustained accountability",
+        "rationale": "The programme theory describes a pathway from engagement to accountability. Reported responsiveness is a different claim from sustained or enforceable accountability.",
+        "basis": [
+          {
+            "record": {
+              "id": "C002",
+              "recordRevision": 1
+            },
+            "anchor": "context-and-theory-provenance",
+            "sourceRefId": "SR004"
+          },
+          {
+            "record": {
+              "id": "C002",
+              "recordRevision": 1
+            },
+            "anchor": "reported-learning-and-limits",
+            "sourceRefId": "SR005"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R007",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "C003",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P002",
+          "recordRevision": 1
+        },
+        "relation": "informs",
+        "scope": "Distribution, classroom practice and measured learning",
+        "rationale": "Delivery variants and learning outcomes differed. The case illustrates why to track what reached classrooms separately from changes in what pupils learned.",
+        "basis": [
+          {
+            "record": {
+              "id": "C003",
+              "recordRevision": 1
+            },
+            "anchor": "findings-and-limits",
+            "sourceRefId": "SR006"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R008",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "C004",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P002",
+          "recordRevision": 1
+        },
+        "relation": "informs",
+        "scope": "Housing stability, clinical outcomes and cost offsets",
+        "rationale": "The housing-stability result coexisted with different clinical and cost findings. The trial evaluated the housing-and-support package in its study sample.",
+        "basis": [
+          {
+            "record": {
+              "id": "C004",
+              "recordRevision": 1
+            },
+            "anchor": "findings-and-limits",
+            "sourceRefId": "SR007"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R009",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "C005",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P002",
+          "recordRevision": 1
+        },
+        "relation": "informs",
+        "scope": "Latrine uptake, growth, diarrhoea and certification",
+        "rationale": "These outcomes did not all move together. The cluster trial evaluated one package and does not establish that all outcomes improved or that the package transfers safely.",
+        "basis": [
+          {
+            "record": {
+              "id": "C005",
+              "recordRevision": 1
+            },
+            "anchor": "findings-and-limits",
+            "sourceRefId": "SR008"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R010",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "P001",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P002",
+          "recordRevision": 1
+        },
+        "relation": "complements",
+        "scope": "Looking behind a measure of channel use",
+        "rationale": "P001 asks whether an actual response is possible, a different question from whether people used the information channel.",
+        "basis": [
+          {
+            "record": {
+              "id": "P001",
+              "recordRevision": 1
+            },
+            "anchor": "language-connections-and-framework-questions"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R011",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "P002",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P001",
+          "recordRevision": 1
+        },
+        "relation": "complements",
+        "scope": "Keeping a plausible response separate from demonstrated benefit",
+        "rationale": "P002 asks which changes were observed, even when P001 identifies an apparently workable response.",
+        "basis": [
+          {
+            "record": {
+              "id": "P002",
+              "recordRevision": 1
+            },
+            "anchor": "language-connections-and-framework-questions"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R012",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "P002",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P001",
+          "recordRevision": 1
+        },
+        "relation": "tension",
+        "scope": "Evidence burden can consume delivery capacity",
+        "rationale": "Both notes flag the possibility that burdensome measurement weakens the ability to respond. The implication is to choose proportionate evidence.",
+        "basis": [
+          {
+            "record": {
+              "id": "P002",
+              "recordRevision": 1
+            },
+            "anchor": "language-connections-and-framework-questions"
+          },
+          {
+            "record": {
+              "id": "P001",
+              "recordRevision": 1
+            },
+            "anchor": "language-connections-and-framework-questions"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R013",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "L001",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P001",
+          "recordRevision": 1
+        },
+        "relation": "questions",
+        "scope": "Whose needs, influence and costs shape the response?",
+        "rationale": "P001 uses this lens to ask about voice and costs. The question supplies neither empirical support nor framework conformance.",
+        "basis": [
+          {
+            "record": {
+              "id": "P001",
+              "recordRevision": 1
+            },
+            "anchor": "language-connections-and-framework-questions"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R014",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "L002",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P001",
+          "recordRevision": 1
+        },
+        "relation": "questions",
+        "scope": "What environmental burdens might follow from the response?",
+        "rationale": "P001 invites an environmental inquiry without assigning a local share of the global boundaries.",
+        "basis": [
+          {
+            "record": {
+              "id": "P001",
+              "recordRevision": 1
+            },
+            "anchor": "language-connections-and-framework-questions"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R015",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "L001",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P002",
+          "recordRevision": 1
+        },
+        "relation": "questions",
+        "scope": "What unmet needs or unequal burdens could visible benefits conceal?",
+        "rationale": "P002 invites the lens to reveal missing questions. It does not supply an unmeasured outcome or affected people's consent.",
+        "basis": [
+          {
+            "record": {
+              "id": "P002",
+              "recordRevision": 1
+            },
+            "anchor": "language-connections-and-framework-questions"
+          }
+        ],
+        "available": true
+      },
+      {
+        "id": "R016",
+        "relationshipRevision": 1,
+        "from": {
+          "id": "L002",
+          "recordRevision": 1
+        },
+        "to": {
+          "id": "P002",
+          "recordRevision": 1
+        },
+        "relation": "questions",
+        "scope": "Which environmental pressures were actually examined?",
+        "rationale": "P002 uses this question to check whether a positive label conceals an unexamined environmental effect.",
+        "basis": [
+          {
+            "record": {
+              "id": "P002",
+              "recordRevision": 1
+            },
+            "anchor": "language-connections-and-framework-questions"
+          }
+        ],
+        "available": true
+      }
+    ],
+    "sources": [
+      {
+        "id": "SR001",
+        "record": {
+          "id": "C001",
+          "recordRevision": 1
+        },
+        "anchor": "context-and-theory-provenance",
+        "role": "programme_theory",
+        "work": {
+          "title": "Development and Implementation of South Asia's First Heat-Health Action Plan in Ahmedabad",
+          "author": "Knowlton et al.",
+          "publisher": "International Journal of Environmental Research and Public Health",
+          "revision": "2014-03-25; DOI 10.3390/ijerph110403473",
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4024996/"
+        },
+        "inspectedOn": "2026-11-08",
+        "accessAtInspection": "public",
+        "inspectedMaterial": "Article text, especially section 3.1 on the published logic model.",
+        "rights": "The article states CC BY 3.0. Some graphics carry separate permission credits.",
+        "limits": "The original plan and supplementary model graphic were not inspected. A published intended pathway does not establish delivery.",
+        "available": true
+      },
+      {
+        "id": "SR002",
+        "record": {
+          "id": "C001",
+          "recordRevision": 1
+        },
+        "anchor": "findings-and-limits",
+        "role": "implementation_account",
+        "work": {
+          "title": "Development and Implementation of South Asia's First Heat-Health Action Plan in Ahmedabad",
+          "author": "Knowlton et al.",
+          "publisher": "International Journal of Environmental Research and Public Health",
+          "revision": "2014-03-25; DOI 10.3390/ijerph110403473",
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4024996/"
+        },
+        "inspectedOn": "2026-11-08",
+        "accessAtInspection": "public",
+        "inspectedMaterial": "Article text, especially sections 2.6 and 3.5 on design, responsibilities and the exercise.",
+        "rights": "The article states CC BY 3.0. Some graphics carry separate permission credits.",
+        "limits": "Programme-linked implementation account. It is the same work as SR001 and does not isolate effects of the response arrangements.",
+        "available": true
+      },
+      {
+        "id": "SR003",
+        "record": {
+          "id": "C001",
+          "recordRevision": 1
+        },
+        "anchor": "findings-and-limits",
+        "role": "observational_evaluation",
+        "work": {
+          "title": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality",
+          "author": "Hess et al.",
+          "publisher": "Journal of Environmental and Public Health",
+          "revision": "2018-11-01; DOI 10.1155/2018/7973519",
+          "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/"
+        },
+        "inspectedOn": "2026-11-08",
+        "accessAtInspection": "public",
+        "inspectedMaterial": "Methods, Tables 1–2, discussion, affiliations and disclosures.",
+        "rights": "The article states a Creative Commons Attribution licence. The version was not established in the note.",
+        "limits": "Pre/post comparison without an untreated-city comparator. Overlapping programme involvement and no raw-data reanalysis.",
+        "available": true
+      },
+      {
+        "id": "SR004",
+        "record": {
+          "id": "C002",
+          "recordRevision": 1
+        },
+        "anchor": "context-and-theory-provenance",
+        "role": "programme_theory",
+        "work": {
+          "title": "Unpacking Making All Voices Count's Research & Evidence Strategy",
+          "author": "Making All Voices Count programme account",
+          "publisher": "Making All Voices Count",
+          "revision": "Publisher account dated 2015-06-11",
+          "locator": "https://www.makingallvoicescount.org/news/unpacking-making-all-voices-counts-research-evidence-strategy/"
+        },
+        "inspectedOn": "2026-11-08",
+        "accessAtInspection": "public",
+        "inspectedMaterial": "Theory prose, research themes, partner and funder information.",
+        "rights": "No explicit content reuse licence was observed on the inspected page.",
+        "limits": "The strategy document and graphic were not inspected. The account describes intended change.",
+        "available": true
+      },
+      {
+        "id": "SR005",
+        "record": {
+          "id": "C002",
+          "recordRevision": 1
+        },
+        "anchor": "reported-learning-and-limits",
+        "role": "publisher_reported_learning",
+        "work": {
+          "title": "ICT-facilitated accountability and engagement in health systems",
+          "author": "Making All Voices Count publisher summary",
+          "publisher": "Making All Voices Count",
+          "revision": "Publisher page added 2017-07-10; full report edition unverified",
+          "locator": "https://www.makingallvoicescount.org/publication/ict-facilitated-accountability-engagement-health-systems-review-making-voices-count-mhealth-accountability-projects/"
+        },
+        "inspectedOn": "2026-11-08",
+        "accessAtInspection": "public",
+        "inspectedMaterial": "Publisher description and key-findings summary; the full 40-page review was not inspected.",
+        "rights": "No explicit content reuse licence was observed on the summary page. The report's reuse terms were not verified.",
+        "limits": "The programme's publisher reported learning from seven projects. Independence, methods and durable accountability effects were not established.",
+        "available": true
+      },
+      {
+        "id": "SR006",
+        "record": {
+          "id": "C003",
+          "recordRevision": 1
+        },
+        "anchor": "findings-and-limits",
+        "role": "randomised_evaluation",
+        "work": {
+          "title": "Mainstreaming an Effective Intervention",
+          "author": "Banerjee, Banerji, Berry, Duflo, Kannan, Mukherji, Shotland and Walton",
+          "publisher": "National Bureau of Economic Research",
+          "revision": "Working Paper 22746, October 2016; DOI 10.3386/w22746",
+          "locator": "https://www.nber.org/system/files/working_papers/w22746/w22746.pdf"
+        },
+        "inspectedOn": "2026-11-08",
+        "accessAtInspection": "public",
+        "inspectedMaterial": "Design and findings, Tables 3 and 5, attrition and disclosures. Table 3 contains the Uttar Pradesh materials-only comparison.",
+        "rights": "The inspected working paper states author copyright and limited quotation permission. No general PDF redistribution permission was recorded.",
+        "limits": "Packages were tested as delivered. A Pratham coauthor participated in design, implementation and review. No independent reanalysis or substitution of the later journal edition.",
+        "available": true
+      },
+      {
+        "id": "SR007",
+        "record": {
+          "id": "C004",
+          "recordRevision": 1
+        },
+        "anchor": "findings-and-limits",
+        "role": "randomised_evaluation",
+        "work": {
+          "title": "National At Home/Chez Soi Final Report",
+          "author": "Goering et al., national research team",
+          "publisher": "Mental Health Commission of Canada",
+          "revision": "2014 national final report",
+          "locator": "https://mentalhealthcommission.ca/wp-content/uploads/2021/09/mhcc_at_home_report_national_cross-site_eng_2_0.pdf"
+        },
+        "inspectedOn": "2026-11-08",
+        "accessAtInspection": "public",
+        "inspectedMaterial": "Summary, housing, clinical and cost findings and methods; especially printed pp. 17–30, 36–38 and 43–44.",
+        "rights": "The report bears ©2014 MHCC. No open reuse licence was established.",
+        "limits": "Two-year results from the combined offer and support package. Unequal follow-up and implementer involvement; no independent reanalysis.",
+        "available": true
+      },
+      {
+        "id": "SR008",
+        "record": {
+          "id": "C005",
+          "recordRevision": 1
+        },
+        "anchor": "findings-and-limits",
+        "role": "randomised_evaluation",
+        "work": {
+          "title": "Effect of a community-led sanitation intervention on child diarrhoea and child growth in rural Mali",
+          "author": "Pickering, Djebbari, Lopez, Coulibaly and Alzua",
+          "publisher": "The Lancet Global Health",
+          "revision": "2015;3:e701–e711; DOI 10.1016/S2214-109X(15)00144-8",
+          "locator": "https://archive.ids.ac.uk/clts/sites/communityledtotalsanitation.org/files/RCT_CLTS_Mali_2015.pdf"
+        },
+        "inspectedOn": "2026-11-08",
+        "accessAtInspection": "public",
+        "inspectedMaterial": "Public archived article, especially methods, Tables 2–4, discussion and disclosures.",
+        "rights": "The inspected PDF states CC BY-NC-ND. The licence version was not established.",
+        "limits": "Dry-season follow-up, mixed outcomes and a Table 2 numerator inconsistency. Supplements and registry history were not inspected.",
+        "available": true
+      },
+      {
+        "id": "SR009",
+        "record": {
+          "id": "C003",
+          "recordRevision": 1
+        },
+        "anchor": "findings-and-limits",
+        "role": "implementation_account",
+        "work": {
+          "title": "Mainstreaming an Effective Intervention",
+          "author": "Banerjee, Banerji, Berry, Duflo, Kannan, Mukherji, Shotland and Walton",
+          "publisher": "National Bureau of Economic Research",
+          "revision": "Working Paper 22746, October 2016; DOI 10.3386/w22746",
+          "locator": "https://www.nber.org/system/files/working_papers/w22746/w22746.pdf"
+        },
+        "inspectedOn": "2026-11-08",
+        "accessAtInspection": "public",
+        "inspectedMaterial": "The working paper's implementation and process discussion about protected time and practical support.",
+        "rights": "The inspected working paper states author copyright and limited quotation permission. No general PDF redistribution permission was recorded.",
+        "limits": "This is the trial authors' process interpretation. It does not separately estimate the effects of time or support and is the same work cited as SR006.",
+        "available": true
+      }
+    ],
+    "snapshotId": "sha256:31002f33b8b3300314025c013e83a40e58f30a6a7666b15adfc6ba9ae671c98e"
+  }
+}

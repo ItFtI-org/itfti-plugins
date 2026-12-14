@@ -1,5 +1,5 @@
 {
-  "name": "itf-plugins",
+  "name": "itfti-plugins",
   "private": true,
   "scripts": {
     "test": "node --test tests/*.test.mjs"

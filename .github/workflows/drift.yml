@@ -1,0 +1,43 @@
+name: FtI schema and example drift
+
+on:
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '37 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Compare bundled files with itfti.org
+        shell: bash
+        run: |
+          funder=plugins/fti-publish-funding-intentions/skills/publish-funding-intentions
+          needs=plugins/fti-publish-organisation-needs/skills/publish-organisation-needs
+          downloaded=$(mktemp)
+          trap 'rm -f "$downloaded"' EXIT
+          status=0
+          check() {
+            local public_path=$1 bundled_file=$2
+            if ! curl --silent --show-error --fail --max-time 20 \
+              "https://itfti.org/$public_path" --output "$downloaded"; then
+              echo "::error::Could not fetch $public_path from itfti.org"
+              status=1
+            elif ! cmp -s "$downloaded" "$bundled_file"; then
+              echo "::error file=$bundled_file::$public_path differs from the bundled file"
+              status=1
+            fi
+          }
+          check schema/fti-manifest-0.1.json "$funder/schemas/fti-manifest-0.1.json"
+          check schema/fti-requirements-0.1.json "$funder/schemas/fti-requirements-0.1.json"
+          check schema/fti-needs-0.1.json "$needs/schemas/fti-needs-0.1.json"
+          check examples/fti-manifest.example.json "$funder/examples/fti-manifest.example.json"
+          check examples/fti-needs.example.json "$needs/examples/fti-needs.example.json"
+          exit "$status"

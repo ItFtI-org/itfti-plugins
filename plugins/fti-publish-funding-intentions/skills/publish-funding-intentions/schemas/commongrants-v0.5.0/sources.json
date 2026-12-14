@@ -1,0 +1,230 @@
+{
+  "version": "0.5.0",
+  "release": "@common-grants/core@0.5.0",
+  "repository": "https://github.com/HHS/simpler-grants-protocol",
+  "sourceRevision": "4abd60e9b362e0e773b03cabb48b757142cce454",
+  "archiveUrl": "https://api.github.com/repos/HHS/simpler-grants-protocol/tarball/4abd60e9b362e0e773b03cabb48b757142cce454",
+  "archiveSha256": "6ee1a9189f77bc1283e61571118ca55699548da6a704be457a4879f7a00f562b",
+  "retrievedOn": "2026-11-10",
+  "license": "CC0-1.0",
+  "licenseSha256": "1dc3471d9b8bdaa8dd9b3cf9aaddf308a9f25c5a48cc44605c746c16b9a764eb",
+  "conversion": "yaml 2.8.1 parse then JSON.stringify, no schema edits",
+  "files": [
+    {
+      "name": "OpportunityBase.yaml",
+      "path": "website/public/schemas/yaml/OpportunityBase.yaml",
+      "sha256": "e0d008e7b7c85b863e9bf16a7c185a32162415f515289eda8f781c81efec12ac",
+      "jsonSha256": "12c20b0363c026b646f4e87e67a0b0b233e183dd91fc033294136f5eeab78323"
+    },
+    {
+      "name": "uuid.yaml",
+      "path": "website/public/schemas/yaml/uuid.yaml",
+      "sha256": "439cd1909e4325c947070021d498ffc94035cbfd8f8f260b4e3dc369601a9f54",
+      "jsonSha256": "9d81d3d7396879b9c92b9586210f99cc874dff438c7f12ff16f8a003c876e7a2"
+    },
+    {
+      "name": "OppIds.yaml",
+      "path": "website/public/schemas/yaml/OppIds.yaml",
+      "sha256": "ef9f1b744a9f5fb7c3e7a7a218d36af910f63530c3813442318192ad26f46142",
+      "jsonSha256": "d0254024becd0c9af26643bafaa258ef0bb4e028785c777b2bd3d2edfbe1ed4d"
+    },
+    {
+      "name": "OppStatus.yaml",
+      "path": "website/public/schemas/yaml/OppStatus.yaml",
+      "sha256": "87928a54191e606b3fe67eede03b397e2e13bdf8ac82316a2376da99915b0948",
+      "jsonSha256": "3cc53a1858045dbd70991e8120b86e238df2822d6c93bf305b247538984415e0"
+    },
+    {
+      "name": "OppFunding.yaml",
+      "path": "website/public/schemas/yaml/OppFunding.yaml",
+      "sha256": "c7c0b318080357f4f6ad11fb9bf15c12cea2e83d4de9dce967c45bc49b1c938b",
+      "jsonSha256": "9a27f09800a714d07ef78a5e3dd11b495f3a74cb701ccc890e1b72f197251695"
+    },
+    {
+      "name": "OrgRefCollection.yaml",
+      "path": "website/public/schemas/yaml/OrgRefCollection.yaml",
+      "sha256": "5f46436e546d3e39e541691903820217ae23cc4ab738e8c3a781234e67d7f7e4",
+      "jsonSha256": "e59b6179b36dea0d1a83db81ea2312815e476f42c19b35040613e05c1df2d43c"
+    },
+    {
+      "name": "OppTimeline.yaml",
+      "path": "website/public/schemas/yaml/OppTimeline.yaml",
+      "sha256": "eb0250c80032a159afa427196a2ed288c438b1e2e177593240405a8acace24e2",
+      "jsonSha256": "287f0556cf0dc7bf2875c614f39194031666c6c90f18d1f78c679ec59068d958"
+    },
+    {
+      "name": "ApplicantType.yaml",
+      "path": "website/public/schemas/yaml/ApplicantType.yaml",
+      "sha256": "dfd54e1155bfbd77fc4f650b8924401446ed1895eaa8cf46d14db6256d2682d7",
+      "jsonSha256": "f2fd75c3e5077a976fa721ae664f26248dfe76a8729f65ee4c6461716344eb84"
+    },
+    {
+      "name": "CustomField.yaml",
+      "path": "website/public/schemas/yaml/CustomField.yaml",
+      "sha256": "1f219ee0f0cb15e8ace6ef86025b71fb7d455277721dba77721114a21a041722",
+      "jsonSha256": "76fb24fb1d5f42bacfa767f9ae583d4d3b67891e18a81e09735b8b62e97059e7"
+    },
+    {
+      "name": "OppIdFon.yaml",
+      "path": "website/public/schemas/yaml/OppIdFon.yaml",
+      "sha256": "fe2783c78d7bb2651b8055047f588bee631ff39b632b77ebb41be732b4ecc2a8",
+      "jsonSha256": "e960b9124af899b8dfd3ce6045c53e6c883c2d17bc246b96e1dc860b3fbaabe0"
+    },
+    {
+      "name": "OppIdAln.yaml",
+      "path": "website/public/schemas/yaml/OppIdAln.yaml",
+      "sha256": "6063a8177567c5b1e9dec121b0260e928ff4e22b0293e5c17e59d879ee970c59",
+      "jsonSha256": "0b2191b95c16af42c39ab3858b8eace1be6cdf55f3d4e8e530559e25aa0e99b2"
+    },
+    {
+      "name": "IdentifierCollection.yaml",
+      "path": "website/public/schemas/yaml/IdentifierCollection.yaml",
+      "sha256": "e4d749886f1102bf3f9b429138059d78f35c0ed3880040c649742a05de9bd54a",
+      "jsonSha256": "e1b52362458c1c5f06104ea47e7b1540b74b37c19b7fd75ce2442f48110cf1e6"
+    },
+    {
+      "name": "OppStatusOptions.yaml",
+      "path": "website/public/schemas/yaml/OppStatusOptions.yaml",
+      "sha256": "55bda32d064381ed692161f9d4c0c13656672b1146a93eb0115e77673c82d06e",
+      "jsonSha256": "f4e7600d520a0b9b3d85e0157b710c294003639f6f3b7f44482858c8f8640a32"
+    },
+    {
+      "name": "Money.yaml",
+      "path": "website/public/schemas/yaml/Money.yaml",
+      "sha256": "96385c0ce5769d209dd674422f68190952df74441ca4b63400d71a1db3e4a8ed",
+      "jsonSha256": "0b0179ea6376cdcb41c9f3d2e8df4ddab5b8f72724770a7c20c1a4f707a0fab2"
+    },
+    {
+      "name": "OrgRef.yaml",
+      "path": "website/public/schemas/yaml/OrgRef.yaml",
+      "sha256": "9649ac076deeeac6512eaf8e7c6a7e763f2672af239115d7f2d3ccdea5b828e9",
+      "jsonSha256": "a91a3e2aefacec99846d5bbec9d30e8c5608018d67003a19d954c5f323862a04"
+    },
+    {
+      "name": "Event.yaml",
+      "path": "website/public/schemas/yaml/Event.yaml",
+      "sha256": "dc3b287e5ac35079f7b53ddfa457858a300a02f3562baff9fecd51cce1ca4e9a",
+      "jsonSha256": "394c10ad4334b767969984d6d88d616d4f0643a639cec12f2cb8af517856ba15"
+    },
+    {
+      "name": "ApplicantTypeOptions.yaml",
+      "path": "website/public/schemas/yaml/ApplicantTypeOptions.yaml",
+      "sha256": "8460ad8f02c5716fdf4bcd37cc621d98bf278080199850112f43c681b3f4f272",
+      "jsonSha256": "7cc2f395dd9bc10f709bcd6d8113dede385506d6653a588b8ee0a3879b2e5d45"
+    },
+    {
+      "name": "CustomFieldType.yaml",
+      "path": "website/public/schemas/yaml/CustomFieldType.yaml",
+      "sha256": "12b1e496bd074648516314fff95784164d9f1052921b0ebb4599803063aed112",
+      "jsonSha256": "614f09a3ef062e68d4d9fecbe697f29b5dc8c1705408cca8a6287b17d80071b6"
+    },
+    {
+      "name": "IdentifierStatus.yaml",
+      "path": "website/public/schemas/yaml/IdentifierStatus.yaml",
+      "sha256": "18a52f35c9f52697692dee7c3f8e4923921d2ebac3805442531cfb27158d9f2e",
+      "jsonSha256": "0509ae0798ba43c505c4e94f4233762b2ad6c1884eb387b55c69f87547c51f87"
+    },
+    {
+      "name": "SystemId.yaml",
+      "path": "website/public/schemas/yaml/SystemId.yaml",
+      "sha256": "cc7d4af7ff957bdb81c436f61a0d36286a1f5f897365a49d6f12573e2b0a4fa3",
+      "jsonSha256": "ce0f71e2e72d52bd1420e2dbc42ff362701957e29956467081efc0c03a640237"
+    },
+    {
+      "name": "Identifier.yaml",
+      "path": "website/public/schemas/yaml/Identifier.yaml",
+      "sha256": "3d7c7f2e3f3d45b7a176f948a47cd2e669992fc1344913aa7bb3593653280231",
+      "jsonSha256": "3381fa3415fb11dcb8a36b36d98e2318c6b39f808f55bca3cf84f90bfd25a66d"
+    },
+    {
+      "name": "decimalString.yaml",
+      "path": "website/public/schemas/yaml/decimalString.yaml",
+      "sha256": "62a546742a7be52aa7e9f58e5946d02e7d4ce8b52d7c51b9eae89ea9705684f5",
+      "jsonSha256": "90fd5562ecc90e0e2baa1e4e002ebd5979bb675024ce7a9e4a6184ef58dadd8a"
+    },
+    {
+      "name": "OrgIds.yaml",
+      "path": "website/public/schemas/yaml/OrgIds.yaml",
+      "sha256": "caa58da15ff8c3bf23281c007cb32c045d1e56e01e7881c579ebbc604ca2c06c",
+      "jsonSha256": "a77c027747f70008ca5ab302fe13f39036206c5c05231d823e767ef140bd160f"
+    },
+    {
+      "name": "SingleDateEvent.yaml",
+      "path": "website/public/schemas/yaml/SingleDateEvent.yaml",
+      "sha256": "1e88335c480c34ee6ac963dbe84b29a6507f030a5c769330cc7170b0162eac0a",
+      "jsonSha256": "c98ecae323bf87e5abd295887afea6cfec4720fccedb4d427d5c6b6274ebf82c"
+    },
+    {
+      "name": "DateRangeEvent.yaml",
+      "path": "website/public/schemas/yaml/DateRangeEvent.yaml",
+      "sha256": "9eb4e169dbac45804e477c4e78a6d5e8c14855a6a7b26baaf08935a12754fc16",
+      "jsonSha256": "ddcec8157b745b7d3f2e61b297eeec42cb644cde4a506fb7c75988ac5433a280"
+    },
+    {
+      "name": "OtherEvent.yaml",
+      "path": "website/public/schemas/yaml/OtherEvent.yaml",
+      "sha256": "3feed66497f02b12c2d75ab5a2b3ee0fe64a2399c85f2c73a03e9edf129a84d4",
+      "jsonSha256": "c9ebf703244e2bf37d65c257f0b2ce3723c5690024167847726e9371d2843cfb"
+    },
+    {
+      "name": "OrgIdEin.yaml",
+      "path": "website/public/schemas/yaml/OrgIdEin.yaml",
+      "sha256": "a614c23e930f1c84881b3a9e84d6fd147d5dc9b5b8ca7be316b9eadb696a362a",
+      "jsonSha256": "c0b90390ba285fdcc56f935e015bf062b982a3b1423fbc67f79a07a7209c4f4c"
+    },
+    {
+      "name": "OrgIdUei.yaml",
+      "path": "website/public/schemas/yaml/OrgIdUei.yaml",
+      "sha256": "971b2b191a16b465a4f6900250e3bdc82cf8bf58c71278462e84ca9a2c770ff7",
+      "jsonSha256": "3d95e3f1e2092c96d021b4b78275627567d44fbaad9c535cbb612089c988c3d8"
+    },
+    {
+      "name": "OrgIdDuns.yaml",
+      "path": "website/public/schemas/yaml/OrgIdDuns.yaml",
+      "sha256": "86d5f4a21947f04ba0347f172de7904499dc3f8ec77ecc7c08cc1470ffd731f1",
+      "jsonSha256": "8427b259a9e750fbcaeb712dd846e3e59218b1847527cd8a33f67df26dd568df"
+    },
+    {
+      "name": "isoDate.yaml",
+      "path": "website/public/schemas/yaml/isoDate.yaml",
+      "sha256": "b4070e168f560d7cf9761c55324c85ee21fd4665b6754a492e299e94e1b2d3d3",
+      "jsonSha256": "0404837426acb469573a1f48fda2565dd7d8f06c37a11a6af142065dcc16f825"
+    },
+    {
+      "name": "isoTime.yaml",
+      "path": "website/public/schemas/yaml/isoTime.yaml",
+      "sha256": "8784cf7baee939263f3bca4f5e3f335c4966ebd97c6ec39c508e8295dd17e8a1",
+      "jsonSha256": "da1116cc435cd9cf6c4406f351ca1dda922ba4771c98c52a3a954f11b87ee77a"
+    },
+    {
+      "name": "EventBase.yaml",
+      "path": "website/public/schemas/yaml/EventBase.yaml",
+      "sha256": "084aee65fc8268c8bd1bfaae89b320496c5a74e3368847377cbd0a70bbb9e5fe",
+      "jsonSha256": "aef8702fca53a245a39814140edd91cf777282a8e0f20d06924d0678c3e4ad7c"
+    },
+    {
+      "name": "employerTaxId.yaml",
+      "path": "website/public/schemas/yaml/employerTaxId.yaml",
+      "sha256": "6fab5b6e71d84681c302e54d285cf4c3951c78d968fed5448cd489c02ff8495c",
+      "jsonSha256": "cdc8e52cf24ab523de45ba9d29f2ddb95ee20ed2771902c333e2fce11c8ff512"
+    },
+    {
+      "name": "samUEI.yaml",
+      "path": "website/public/schemas/yaml/samUEI.yaml",
+      "sha256": "a82cbd453762d8b323190539c727774c2f7a700af01f2c84cb8e6cdbe815999d",
+      "jsonSha256": "dbecdae716f3fb811b164128af4dd49765eb2fd34e99453eb2fd1afbffb22890"
+    },
+    {
+      "name": "duns.yaml",
+      "path": "website/public/schemas/yaml/duns.yaml",
+      "sha256": "156a7ef86d366bdb8ac465fd4816fed9312e4dc5310a6ae3c7dbe78c5b19e892",
+      "jsonSha256": "4e1dcfaa1f7c7446f6a5ded332c37fbe6ea12c1929d14b43545113fd60e20247"
+    },
+    {
+      "name": "EventType.yaml",
+      "path": "website/public/schemas/yaml/EventType.yaml",
+      "sha256": "125ea765bd98b81e90fa47dce8b7dad1cda9a61eb8e8aae91f3f8e517811ac15",
+      "jsonSha256": "a9edb9ad5ab19318a803c2580a84f8d145a27fafcaf396f85d1be722c08e83a2"
+    }
+  ]
+}

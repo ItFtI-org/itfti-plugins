@@ -2,6 +2,12 @@ ItFtI plugins — licence scope
 
 Copyright (c) 2026 Artem Zhiganov, except where otherwise credited.
 
+FtI publisher plugins: CC0-1.0
+The original material under plugins/fti-publish-funding-intentions/ and
+plugins/fti-publish-organisation-needs/ is dedicated to the public domain
+under CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/.
+Bundled sources retain their own licences.
+
 Original written content: CC-BY-SA-4.0
 The original skill instructions, documentation and attribution notices are
 licensed under Creative Commons Attribution-ShareAlike 4.0 International.
@@ -25,7 +31,7 @@ copies of material from Impact to Funding. Unchanged material obtained under an
 earlier MIT grant can still be used under that grant.
 
 User materials
-Using the skill or tools does not automatically apply either licence to users'
+Using the skill or tools does not automatically apply these licences to users'
 inputs, evidence, personal information or generated outputs. Sharing protected
 ItFtI plugins text copied or adapted into an output can carry its attribution
 and ShareAlike obligations. Consent, confidentiality and other rights remain

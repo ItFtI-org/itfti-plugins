@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "OppStatusOptions.yaml",
+  "type": "string",
+  "enum": [
+    "forecasted",
+    "open",
+    "closed",
+    "custom"
+  ],
+  "description": "The set of values accepted for opportunity status:\n- `forecasted`: The opportunity is forecasted and not yet open for applications\n- `open`: The opportunity is open for applications\n- `closed`: The opportunity is no longer accepting applications\n- `custom`: A custom status"
+}

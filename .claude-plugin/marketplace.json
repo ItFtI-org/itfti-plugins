@@ -1,0 +1,19 @@
+{
+  "name": "itfti",
+  "description": "ItFtI publisher skills for drafting and checking Funding to Impact files.",
+  "owner": { "name": "ItFtI" },
+  "plugins": [
+    {
+      "name": "fti-publish-funding-intentions",
+      "version": "0.1.0",
+      "description": "Optional: turn your funding page into a checked FtI file for applicants and their AI assistants.",
+      "source": "./plugins/fti-publish-funding-intentions"
+    },
+    {
+      "name": "fti-publish-organisation-needs",
+      "version": "0.1.0",
+      "description": "Optional: write and check an FtI file that tells volunteers and their AI assistants what your organisation needs.",
+      "source": "./plugins/fti-publish-organisation-needs"
+    }
+  ]
+}

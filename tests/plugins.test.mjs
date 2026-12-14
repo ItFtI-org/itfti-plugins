@@ -156,11 +156,19 @@ function verifyCommonGrants(folder) {
 
 test('the bundled validators check public examples and reject invalid drafts', async (t) => {
   const probe = 'import importlib.util, sys; sys.exit(0 if importlib.util.find_spec("jsonschema") else 3)';
-  const python = spawnSync('python3', ['-c', probe], { encoding: 'utf8', timeout: 10_000 });
-  if (python.error?.code === 'ENOENT') return t.skip('python3 is not installed');
-  if (python.status === 3) return t.skip('jsonschema is not installed for python3');
-  assert.ifError(python.error);
-  assert.equal(python.status, 0, python.stderr);
+  // On Windows, `python3` can be a Microsoft Store stub that exits 9009, so try the
+  // other usual launchers before deciding Python is missing.
+  const candidates = [['python3'], ['python'], ['py', '-3']];
+  let interpreter;
+  let withoutJsonschema;
+  for (const [command, ...args] of candidates) {
+    const python = spawnSync(command, [...args, '-c', probe], { encoding: 'utf8', timeout: 10_000 });
+    if (python.status === 0) { interpreter = [command, ...args]; break; }
+    if (python.status === 3) withoutJsonschema ??= command;
+  }
+  if (!interpreter && withoutJsonschema) return t.skip(`jsonschema is not installed for ${withoutJsonschema}`);
+  if (!interpreter) return t.skip('Python 3 is not installed');
+  const [pythonCommand, ...pythonArgs] = interpreter;
 
   const scratch = mkdtempSync(path.join(os.tmpdir(), 'fti-publisher-'));
   t.after(() => rmSync(scratch, { recursive: true, force: true }));
@@ -172,7 +180,7 @@ test('the bundled validators check public examples and reject invalid drafts', a
       const draft = path.join(scratch, `${mode}.json`);
       const original = JSON.parse(readFileSync(example, 'utf8'));
       const run = (file, status, flags = []) => {
-        const result = spawnSync('python3', [...flags, script, file, mode], { encoding: 'utf8', timeout: 10_000 });
+        const result = spawnSync(pythonCommand, [...pythonArgs, ...flags, script, file, mode], { encoding: 'utf8', timeout: 10_000 });
         assert.ifError(result.error);
         assert.equal(result.status, status, result.stderr || result.stdout);
         return JSON.parse(result.stdout);

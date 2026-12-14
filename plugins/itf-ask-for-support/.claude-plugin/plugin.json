@@ -1,0 +1,8 @@
+{
+  "name": "itf-ask-for-support",
+  "version": "0.1.0",
+  "description": "Draft or revise a request for support or funding for your work. Installs and uses the Impact to Funding skill.",
+  "author": { "name": "Artem Zhiganov" },
+  "homepage": "https://github.com/zhiganov/impact-to-funding",
+  "dependencies": ["itf"]
+}

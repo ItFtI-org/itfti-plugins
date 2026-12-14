@@ -1,6 +1,6 @@
 {
   "name": "itf-reconstruct-theory-of-change",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reconstruct a theory of change from work that already exists: work out a pathway nobody wrote down, or compare what a project says with what it does. Entry point to Impact to Funding's reconstruction playbook. Installs and uses the Impact to Funding skill.",
   "author": { "name": "Artem Zhiganov" },
   "homepage": "https://github.com/zhiganov/impact-to-funding",

@@ -1,6 +1,6 @@
 ---
 name: organisation-contributions
-description: "Offer your skills to an existing organisation: inspect a need it has published, or find compatible needs, and shape a bounded contribution. Entry point to Impact to Funding's organisation contribution playbook."
+description: "Help an organisation you care about with your skills, such as design, code, writing or marketing: a charity, community group, open-source project or local service. Find what it needs, inspect a need it has published, and shape a bounded offer, paid or pro bono. Entry point to Impact to Funding's organisation contribution playbook."
 ---
 
 This skill is an entry point. It holds no playbook text.

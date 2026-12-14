@@ -37,6 +37,6 @@ licence texts themselves retain their own terms. The content licence does not
 clear source rights, privacy, personal information, trademarks or endorsement.
 
 Using ItFtI plugins does not license your evidence, inputs or generated outputs
-under CC BY-SA. If an output shares protected text copied or adapted from ItF
-Playbooks, that text may carry licence obligations. Copyright exceptions and
+under CC BY-SA. If an output shares protected text copied or adapted from ItFtI
+plugins, that text may carry licence obligations. Copyright exceptions and
 limitations remain available.

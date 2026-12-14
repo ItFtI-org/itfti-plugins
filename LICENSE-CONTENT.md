@@ -2,7 +2,7 @@
 
 Copyright © 2026 Artem Zhiganov, except where otherwise credited.
 
-Original written content in ItF Playbooks is licensed under the
+Original written content in ItFtI plugins is licensed under the
 **Creative Commons Attribution-ShareAlike 4.0 International licence**
 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),
 [full legal terms](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en)).
@@ -36,7 +36,7 @@ Original software remains [MIT-licensed](LICENSE-CODE). Third-party works and th
 licence texts themselves retain their own terms. The content licence does not
 clear source rights, privacy, personal information, trademarks or endorsement.
 
-Using ItF Playbooks does not license your evidence, inputs or generated outputs
+Using ItFtI plugins does not license your evidence, inputs or generated outputs
 under CC BY-SA. If an output shares protected text copied or adapted from ItF
 Playbooks, that text may carry licence obligations. Copyright exceptions and
 limitations remain available.

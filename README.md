@@ -1,6 +1,10 @@
 # ItFtI plugins
 
-This repository holds Claude Code plugins for ItFtI. Today it holds the entry plugins for [Impact to Funding](https://github.com/zhiganov/impact-to-funding) (ItF). Each plugin gives you a way to start one task by name. ItF holds the playbooks and applies its privacy guidance when you use them.
+This repository holds Claude Code plugins for ItFtI. The entry plugins give you a way to start one [Impact to Funding](https://github.com/zhiganov/impact-to-funding) (ItF) task by name. ItF holds the playbooks and applies its privacy guidance when you use them.
+
+## Impact to Funding
+
+`plugins/itf/` holds the core skill and its local reference library. ItF's release workflow generates this folder from a tagged release. Make changes in the [source repository](https://github.com/zhiganov/impact-to-funding), then release them through that workflow. The folder includes its licences.
 
 ## Ask for support
 

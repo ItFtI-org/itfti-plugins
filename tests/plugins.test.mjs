@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { lstatSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
@@ -9,7 +10,7 @@ const allowedEntries = new Set(['.claude-plugin', 'skills', 'README.md']);
 
 test('each entry plugin hands over to one ItF playbook', async (t) => {
   const folders = readdirSync(pluginsDir, { withFileTypes: true })
-    .filter((entry) => entry.isDirectory());
+    .filter((entry) => entry.isDirectory() && entry.name !== 'itf');
   assert.ok(folders.length > 0, 'Expected at least one plugin folder');
 
   for (const { name } of folders) {
@@ -45,4 +46,36 @@ test('each entry plugin hands over to one ItF playbook', async (t) => {
       assert.ok(body.includes('itf:impact-to-funding'), `${name}: SKILL.md must name itf:impact-to-funding`);
     });
   }
+});
+
+function pluginFiles(folder, prefix = '') {
+  return readdirSync(folder, { withFileTypes: true }).flatMap((entry) => {
+    const relative = `${prefix}${entry.name}`;
+    if (entry.isDirectory()) {
+      return pluginFiles(path.join(folder, entry.name), `${relative}/`);
+    }
+    assert.ok(entry.isFile(), `itf: ${relative} must be a regular file`);
+    return [relative];
+  });
+}
+
+test('the built itf plugin matches its release provenance', (t) => {
+  const folder = path.join(pluginsDir, 'itf');
+  const entry = lstatSync(folder, { throwIfNoEntry: false });
+  if (!entry) return t.skip('No core release published yet');
+  assert.ok(entry.isDirectory(), 'plugins/itf must be a directory');
+
+  const files = pluginFiles(folder).filter((file) => file !== 'provenance.json');
+  const provenance = JSON.parse(readFileSync(path.join(folder, 'provenance.json'), 'utf8'));
+  assert.equal(provenance.contractVersion, 'itf.claude-plugin/0.1');
+  assert.deepEqual(files.sort(), Object.keys(provenance.files).sort(), 'itf: file inventory');
+  for (const file of files) {
+    const hash = createHash('sha256').update(readFileSync(path.join(folder, file))).digest('hex');
+    assert.equal(hash, provenance.files[file], `itf: SHA-256 for ${file}`);
+  }
+
+  const manifest = JSON.parse(readFileSync(path.join(folder, '.claude-plugin', 'plugin.json'), 'utf8'));
+  assert.equal(manifest.name, 'itf');
+  assert.match(provenance.tag, /^v.+/);
+  assert.equal(manifest.version, provenance.tag.slice(1));
 });

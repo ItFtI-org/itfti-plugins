@@ -17,7 +17,7 @@ must use CC BY-SA 4.0 or a compatible licence, as provided by its terms. Do not
 imply endorsement or impose additional restrictions that the licence prohibits.
 
 For attribution, identify *ItF Playbooks* and Artem Zhiganov, preserve other
-applicable credits and link the [source repository](https://github.com/ItFtI-org/itf-playbooks)
+applicable credits and link the [source repository](https://github.com/ItFtI-org/itf-plugins)
 and, where available, the source revision. Reasonable attribution appropriate to
 the medium is sufficient.
 
